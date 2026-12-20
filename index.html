@@ -1,0 +1,2672 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Green Truck · Перевозчики МСК/СПб и формат дальнейшей работы</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* === CLEAN EXECUTIVE DESIGN SYSTEM (Light Default + Obsidian Dark) === */
+:root,
+html[data-theme="light"] {
+  --accent: #047857;
+  --accent-bright: #059669;
+  --accent-hover: #065F46;
+  --accent-soft: rgba(4, 120, 87, 0.08);
+  --accent-border: rgba(4, 120, 87, 0.28);
+  --accent-ink: #065F46;
+  --on-accent: #FFFFFF;
+
+  --canvas: #F5F6F3;
+  --surface: #FFFFFF;
+  --surface-2: #EEF1EC;
+  --surface-hover: #E5EAE2;
+  --glass: rgba(255, 255, 255, 0.90);
+  --line: rgba(15, 27, 21, 0.10);
+  --line-strong: rgba(15, 27, 21, 0.20);
+
+  --ink: #111915;
+  --ink-2: #3F4E47;
+  --ink-3: #52635B;
+
+  --ok: #059669;
+  --ok-soft: rgba(5, 150, 105, 0.10);
+  --ok-ink: #065F46;
+  --warn: #B45309;
+  --warn-soft: rgba(180, 83, 9, 0.10);
+  --warn-ink: #92400E;
+  --bad: #DC2626;
+  --bad-soft: rgba(220, 38, 38, 0.09);
+  --bad-ink: #991B1B;
+  --info: #0369A1;
+  --info-soft: rgba(3, 105, 161, 0.09);
+  --info-ink: #075985;
+
+  --shadow-sm: 0 1px 2px rgba(15, 27, 21, 0.05), 0 6px 18px rgba(15, 27, 21, 0.04);
+  --shadow-md: 0 2px 4px rgba(15, 27, 21, 0.05), 0 14px 32px rgba(15, 27, 21, 0.07);
+
+  --radius: 18px;
+  --radius-sm: 11px;
+  --display: 'Manrope', 'Onest', system-ui, -apple-system, sans-serif;
+  --font: 'Onest', system-ui, -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+html[data-theme="dark"] {
+  --accent: #10B981;
+  --accent-bright: #34D399;
+  --accent-hover: #2EE59D;
+  --accent-soft: rgba(16, 185, 129, 0.12);
+  --accent-border: rgba(52, 211, 153, 0.34);
+  --accent-ink: #6EE7B7;
+  --on-accent: #042419;
+
+  --canvas: #070C0A;
+  --surface: #0E1613;
+  --surface-2: #15201B;
+  --surface-hover: #1B2923;
+  --glass: rgba(14, 22, 19, 0.88);
+  --line: rgba(255, 255, 255, 0.10);
+  --line-strong: rgba(255, 255, 255, 0.19);
+
+  --ink: #F3F8F5;
+  --ink-2: #B2C3BA;
+  --ink-3: #8FA399;
+
+  --ok: #10B981;
+  --ok-soft: rgba(16, 185, 129, 0.14);
+  --ok-ink: #6EE7B7;
+  --warn: #F59E0B;
+  --warn-soft: rgba(245, 158, 11, 0.14);
+  --warn-ink: #FCD34D;
+  --bad: #F43F5E;
+  --bad-soft: rgba(244, 63, 94, 0.14);
+  --bad-ink: #FDA4AF;
+  --info: #38BDF8;
+  --info-soft: rgba(56, 189, 248, 0.13);
+  --info-ink: #7DD3FC;
+
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.42);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 15.5px/1.6 var(--font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  transition: background .25s ease, color .25s ease;
+}
+
+/* Деликатный градиентный верх страницы */
+.bg-wash {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(60% 38% at 15% 0%, var(--accent-soft), transparent 70%);
+}
+
+/* Сетка */
+.layout {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 26px 20px 110px;
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  gap: 34px;
+}
+
+/* Боковая панель (ПК) */
+aside.rail {
+  position: sticky;
+  top: 24px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.brand-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 14px;
+}
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 800 13.5px/1.3 var(--display);
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.brand-slash {
+  display: inline-block;
+  width: 5px;
+  height: 17px;
+  background: var(--accent);
+  transform: skewX(-16deg);
+  border-radius: 2px;
+}
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 99px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink);
+  font: 600 12.5px/1.3 var(--font);
+  cursor: pointer;
+  transition: background .16s ease, border-color .16s ease;
+}
+.theme-btn:hover { border-color: var(--accent-border); background: var(--accent-soft); }
+.theme-btn:focus-visible, button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+nav.toc { padding: 10px; }
+nav.toc .toc-title {
+  font: 700 12.5px/1.3 var(--mono);
+  color: var(--ink-3);
+  padding: 4px 10px 8px;
+}
+nav.toc a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border-radius: 9px;
+  color: var(--ink-2);
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.35;
+  transition: background .15s ease, color .15s ease;
+}
+nav.toc a .num {
+  font: 600 12px/1.3 var(--mono);
+  color: var(--ink-3);
+  min-width: 18px;
+}
+nav.toc a:hover { color: var(--ink); background: var(--surface-2); }
+nav.toc a.active {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+nav.toc a.active .num { color: var(--accent); }
+
+.rail-summary { padding: 16px; }
+.rail-summary .rs-label {
+  font: 600 12.5px/1.3 var(--mono);
+  color: var(--ink-3);
+}
+.rail-summary .rs-budget {
+  font: 700 25px/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.02em;
+  color: var(--ink);
+  margin: 6px 0 4px;
+}
+.rail-summary .rs-meta {
+  font-size: 13px;
+  color: var(--ink-2);
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+/* Быстрая мобильная полоса навигации */
+.mob-quick-nav {
+  display: none;
+  gap: 6px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+.mob-quick-nav a {
+  flex: 1 1 auto;
+  text-align: center;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  font: 600 13px/1.3 var(--font);
+}
+
+/* Кнопки */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 11px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: 700 14.5px/1.3 var(--display);
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: background .15s ease, transform .15s ease;
+}
+.btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+.btn-primary:active { transform: translateY(0); }
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 11px;
+  background: var(--surface-2);
+  color: var(--ink);
+  font: 600 13.5px/1.3 var(--font);
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease;
+}
+.btn-secondary:hover { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-ink); }
+
+main { min-width: 0; }
+
+/* Карточки */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Hero */
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 22px;
+  padding: 30px 30px 26px;
+  box-shadow: var(--shadow-md);
+}
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 12.5px/1.35 var(--mono);
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  padding: 5px 12px;
+  border-radius: 99px;
+  margin-bottom: 14px;
+}
+h1 {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 36px;
+  font-size: clamp(26px, 3.4vw, 38px);
+  line-height: 1.14;
+  letter-spacing: -.03em;
+  margin: 0 0 12px;
+  color: var(--ink);
+}
+.lead {
+  font-size: 16px;
+  line-height: 1.56;
+  color: var(--ink-2);
+  margin: 0 0 18px;
+  max-width: 740px;
+}
+.priority-lock {
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: 12px;
+  padding: 12px 15px;
+  font-size: 14px;
+  line-height: 1.48;
+  color: var(--ink);
+  margin-bottom: 18px;
+}
+.priority-lock strong { color: var(--accent-ink); }
+
+.hero-bento {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: 10px;
+}
+.bento-tile {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 15px 16px;
+}
+.bento-tile.featured {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+.bento-tile .bt-val {
+  font: 800 clamp(20px, 2vw, 24px)/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.02em;
+  white-space: nowrap;
+  color: var(--ink);
+  margin-bottom: 5px;
+}
+.bento-tile.featured .bt-val { color: var(--accent-ink); }
+.bento-tile .bt-lbl {
+  font-size: 13px;
+  color: var(--ink-2);
+  line-height: 1.42;
+}
+
+/* Секции и строгая типографическая иерархия */
+section.block { margin-top: 40px; }
+.sec-head { margin-bottom: 16px; }
+.sec-tag {
+  font: 600 12.5px/1.35 var(--mono);
+  color: var(--accent-ink);
+  margin-bottom: 5px;
+}
+h2 {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 27px;
+  font-size: clamp(22px, 2.5vw, 28px);
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+h3 {
+  font: 700 16.5px/1.3 var(--display);
+  letter-spacing: -.01em;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+.sec-lead {
+  font-size: 15px;
+  color: var(--ink-2);
+  margin: 0;
+  max-width: 740px;
+}
+
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.stack { display: flex; flex-direction: column; gap: 12px; }
+
+/* Пиллы статусов */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: 600 12.5px/1.3 var(--font);
+  padding: 3px 10px;
+  border-radius: 99px;
+  white-space: nowrap;
+}
+.pill.ok { background: var(--ok-soft); color: var(--ok-ink); border: 1px solid rgba(5, 150, 105, 0.22); }
+.pill.wa { background: var(--warn-soft); color: var(--warn-ink); border: 1px solid rgba(180, 83, 9, 0.22); }
+.pill.no { background: var(--bad-soft); color: var(--bad-ink); border: 1px solid rgba(220, 38, 38, 0.22); }
+.pill.in { background: var(--info-soft); color: var(--info-ink); border: 1px solid rgba(3, 105, 161, 0.22); }
+.pill.ne { background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line); }
+
+.reason-card h3 { margin-top: 10px; }
+.reason-card p { font-size: 14px; color: var(--ink-2); margin: 0; }
+
+.callout {
+  margin-top: 14px;
+  padding: 13px 16px;
+  border-radius: 13px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.callout strong { color: var(--accent-ink); }
+
+/* Факты рынка */
+.market-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.market-item .mi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.market-item .mi-num {
+  font: 700 14px/1.3 var(--mono);
+  color: var(--accent-ink);
+  font-variant-numeric: tabular-nums;
+}
+.market-item p { font-size: 14px; color: var(--ink-2); margin: 0; }
+.market-item .src { display: inline-block; margin-top: 8px; font: 500 12.5px/1.35 var(--mono); color: var(--ink-3); }
+
+/* Раскрываемые блоки (Progressive disclosure) */
+details.disclosure {
+  margin-top: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 15px;
+  box-shadow: var(--shadow-sm);
+}
+details.disclosure summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font: 700 14.5px/1.35 var(--display);
+  color: var(--ink);
+}
+details.disclosure summary::-webkit-details-marker { display: none; }
+details.disclosure summary .sum-hint {
+  font: 500 13px/1.3 var(--font);
+  color: var(--ink-3);
+  flex-shrink: 0;
+}
+details.disclosure[open] summary {
+  border-bottom: 1px solid var(--line);
+}
+details.disclosure .disc-body {
+  padding: 16px 18px;
+}
+
+/* Примеры текстов и чипы параметров */
+.copy-box {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.copy-box .cb-head {
+  font: 700 12.5px/1.3 var(--mono);
+  color: var(--accent-ink);
+  margin-bottom: 6px;
+}
+
+.param-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+.param-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+.param-card .pc-title { display: block; font: 700 15px/1.3 var(--display); margin-bottom: 3px; color: var(--ink); }
+.param-card .pc-hint { font-size: 13px; color: var(--ink-2); margin-bottom: 10px; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 7px; }
+.chip {
+  min-height: 38px;
+  padding: 7px 13px;
+  border-radius: 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink);
+  font: 600 13px/1.3 var(--font);
+  cursor: pointer;
+  transition: background .14s ease, border-color .14s ease;
+}
+.chip:hover { border-color: var(--accent-border); background: var(--surface-hover); }
+.chip[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+/* Галерея карточек рассылки */
+.bonus-gallery {
+  background: var(--surface);
+  border: 1px solid var(--accent-border);
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow-sm);
+}
+.bg-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.bonus-gallery p { margin: 0 0 14px; font-size: 14px; color: var(--ink-2); max-width: 760px; }
+
+.seg-tabs {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 11px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  gap: 3px;
+}
+.seg-tab {
+  padding: 7px 13px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink-2);
+  font: 600 13px/1.3 var(--font);
+  cursor: pointer;
+}
+.seg-tab[aria-selected="true"] {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.cards-grid.two-col {
+  grid-template-columns: repeat(2, minmax(0, 260px));
+}
+.cards-grid.hidden { display: none; }
+.preview-thumb {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  overflow: hidden;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  transition: transform .18s ease, border-color .18s ease;
+}
+.preview-thumb:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-border);
+}
+.preview-thumb .img-wrap {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  overflow: hidden;
+  background: #0A100D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.preview-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.preview-thumb .pt-cap {
+  padding: 9px 11px;
+  font: 700 13px/1.3 var(--display);
+  color: var(--ink);
+}
+.preview-thumb .pt-sub {
+  display: block;
+  font: 500 12.5px/1.3 var(--mono);
+  color: var(--ink-3);
+  margin-top: 2px;
+}
+
+/* Правила 14-дневного теста */
+.rules-bar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.rule-tile {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: var(--shadow-sm);
+}
+.rule-tile .rt-k {
+  font: 700 12.5px/1.3 var(--mono);
+  color: var(--accent-ink);
+  margin-bottom: 5px;
+}
+.rule-tile p { margin: 0; font-size: 13.5px; color: var(--ink-2); line-height: 1.45; }
+
+/* Карточки каналов пилота */
+.channel-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+  transition: border-color .18s ease, opacity .18s ease;
+}
+.channel-card[data-decision="pilot"] {
+  border-color: var(--accent-border);
+  background: linear-gradient(180deg, var(--accent-soft), var(--surface) 44%);
+}
+.channel-card[data-decision="later"] {
+  border-color: rgba(180, 83, 9, 0.28);
+}
+.channel-card[data-decision="no"] {
+  border-color: rgba(220, 38, 38, 0.25);
+  opacity: .70;
+}
+
+.ch-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.ch-title-wrap { flex: 1 1 300px; }
+.ch-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.ch-card-title { font: 700 17px/1.3 var(--display); letter-spacing: -.015em; margin: 0; color: var(--ink); }
+.ch-metrics { display: flex; flex-wrap: wrap; gap: 7px; }
+.ch-m {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 5px 10px;
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: var(--ink-2);
+}
+.ch-m b { font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--ink); font-weight: 600; }
+.ch-desc { font-size: 14px; color: var(--ink-2); margin: 0 0 11px; }
+
+/* Компактный рентген риска внутри карточки канала (закрыт по умолчанию) */
+details.ch-xray {
+  margin: 0 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-2);
+  transition: border-color .16s ease, background .16s ease;
+}
+details.ch-xray[open] {
+  border-color: var(--line-strong);
+  background: var(--canvas);
+}
+details.ch-xray summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 7px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font: 600 13px/1.35 var(--font);
+  color: var(--ink-2);
+  user-select: none;
+}
+details.ch-xray summary::-webkit-details-marker { display: none; }
+details.ch-xray summary:hover { color: var(--ink); }
+details.ch-xray .xray-chev {
+  font-size: 12px;
+  color: var(--ink-3);
+  transition: transform .16s ease;
+  flex-shrink: 0;
+}
+details.ch-xray[open] .xray-chev { transform: rotate(180deg); color: var(--accent-ink); }
+.ch-xray-body {
+  padding: 9px 12px 11px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.ch-xray-row b { font-weight: 700; color: var(--ink); }
+.ch-xray-row.xr-risk b { color: var(--warn-ink); }
+.ch-xray-row.xr-guard b { color: var(--accent-ink); }
+.ch-xray-row.xr-stop b { color: var(--bad-ink); }
+
+.grid-3.hidden { display: none; }
+.idea-tabs { max-width: 100%; flex-wrap: wrap; }
+.idea-tab {
+  padding: 7px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink-2);
+  font: 600 13px/1.3 var(--font);
+  cursor: pointer;
+}
+.idea-tab[aria-selected="true"] {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+
+.decision-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.dec-btn {
+  min-height: 39px;
+  padding: 7px 13px;
+  border-radius: 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink);
+  font: 600 13px/1.3 var(--font);
+  cursor: pointer;
+}
+.dec-btn:hover { background: var(--surface-hover); }
+.dec-btn.d-pilot[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+.dec-btn.d-later[aria-pressed="true"] {
+  background: var(--warn);
+  border-color: var(--warn);
+  color: #FFFFFF;
+}
+html[data-theme="dark"] .dec-btn.d-later[aria-pressed="true"] { color: #1F1302; }
+.dec-btn.d-no[aria-pressed="true"] {
+  background: var(--bad);
+  border-color: var(--bad);
+  color: #FFFFFF;
+}
+.ch-note {
+  flex: 1 1 200px;
+  min-height: 39px;
+  padding: 7px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--canvas);
+  color: var(--ink);
+  font: 400 13.5px/1.35 var(--font);
+}
+.ch-note::placeholder { color: var(--ink-3); }
+
+/* Шаги контроля и карта задач */
+.steps-4 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.step-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px; height: 28px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-ink);
+  font: 700 12.5px/1.3 var(--mono);
+  margin-bottom: 9px;
+}
+.step-box p { font-size: 13.5px; color: var(--ink-2); margin: 0; }
+
+.roadmap-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+.rm-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+.rm-item .rm-step { font: 600 12.5px/1.3 var(--mono); color: var(--accent-ink); margin-bottom: 6px; }
+.rm-item p { font-size: 13.5px; color: var(--ink-2); margin: 0; }
+.rm-item .rm-gain {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--ink);
+}
+.rm-item .rm-gain b { color: var(--accent-ink); }
+
+/* Таблица сравнения */
+.tbl-wrap {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 6px;
+  box-shadow: var(--shadow-sm);
+}
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 700 12.5px/1.3 var(--mono); color: var(--ink-3); background: var(--surface-2); }
+tr:last-child td { border-bottom: 0; }
+tr.highlight td { background: var(--accent-soft); font-weight: 600; color: var(--ink); }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Выбор тарифа и 3 корзины */
+.offer-tier-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 14px 0; }
+.tier-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 6px;
+  padding: 16px;
+  border-radius: 15px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color .16s ease, background .16s ease;
+}
+.tier-btn:hover { border-color: var(--accent-border); background: var(--surface-hover); }
+.tier-btn[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.tier-btn .tb-price { font: 800 20px/1.2 var(--mono); font-variant-numeric: tabular-nums; color: var(--accent-ink); }
+.tier-btn .tb-name { font: 700 15px/1.3 var(--display); }
+.tier-btn .tb-desc { font-size: 13px; color: var(--ink-2); line-height: 1.45; }
+
+.baskets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 12px 0; }
+.basket {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 14px 16px;
+}
+.basket .bk-pct { font: 800 19px/1.2 var(--mono); color: var(--accent-ink); margin-bottom: 5px; }
+.basket p { margin: 0; font-size: 13px; color: var(--ink-2); }
+
+.rhythm-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.rhythm-box {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 14px 16px;
+  min-width: 0;
+}
+.rhythm-box .rb-freq { font: 700 12.5px/1.3 var(--mono); color: var(--accent-ink); margin-bottom: 5px; }
+.rhythm-box p { margin: 0; font-size: 13px; color: var(--ink-2); }
+
+/* Итоговый экран отправки */
+.summary-box {
+  background: var(--surface);
+  border: 1px solid var(--accent-border);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: var(--shadow-md);
+}
+.summary-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 16px;
+}
+.summary-kpis { display: flex; flex-wrap: wrap; gap: 22px; }
+.sk-item .sk-l { font: 600 12.5px/1.3 var(--mono); color: var(--ink-3); margin-bottom: 4px; }
+.sk-item .sk-v { font: 800 22px/1.2 var(--mono); font-variant-numeric: tabular-nums; color: var(--ink); }
+.sk-item .sk-v.acc { color: var(--accent-ink); }
+
+.preview-msg {
+  font: 13px/1.55 var(--mono);
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 260px;
+  overflow-y: auto;
+  color: var(--ink);
+  margin: 8px 0 16px;
+}
+textarea.general-note {
+  width: 100%;
+  min-height: 80px;
+  padding: 12px 14px;
+  border-radius: 11px;
+  border: 1px solid var(--line-strong);
+  background: var(--canvas);
+  color: var(--ink);
+  font: 400 14px/1.5 var(--font);
+  resize: vertical;
+  margin-bottom: 14px;
+}
+.actions-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.actions-row .btn-primary { width: auto; flex: 1 1 260px; min-height: 48px; font-size: 15px; }
+.actions-row .btn-secondary { flex: 0 1 auto; min-height: 48px; }
+
+/* Мобильный док */
+.mobile-dock {
+  display: none;
+  position: fixed;
+  left: 12px; right: 12px;
+  bottom: calc(10px + env(safe-area-inset-bottom));
+  z-index: 40;
+  background: var(--glass);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  padding: 9px 11px 9px 14px;
+  box-shadow: var(--shadow-md);
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.mobile-dock .md-info { font-size: 12.5px; color: var(--ink-2); line-height: 1.3; }
+.mobile-dock .md-info b { display: block; font: 700 15.5px/1.25 var(--mono); color: var(--ink); }
+.mobile-dock .btn-primary { width: auto; padding: 9px 14px; min-height: 40px; font-size: 13px; }
+
+/* Карточки идей роста (кликабельные) */
+.idea-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+  transition: border-color .16s ease, background .16s ease;
+}
+.idea-card:hover {
+  border-color: var(--accent-border);
+  background: var(--surface-hover);
+}
+.idea-card.picked {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.idea-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  margin-top: 2px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--accent-border);
+  background: var(--surface);
+  color: var(--accent-ink);
+  font: 600 13px/1.3 var(--font);
+  cursor: pointer;
+}
+.idea-more:hover { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+
+/* Модальное окно разбора идеи */
+.idea-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 105;
+  background: rgba(8, 14, 11, 0.72);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.idea-modal.open { display: flex; }
+.idea-sheet {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  border-radius: 20px;
+  padding: 24px 24px 20px;
+  box-shadow: var(--shadow-md);
+}
+.idea-sheet-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.idea-sheet-head h3 {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1.25;
+  margin: 6px 0 0;
+}
+.idea-close {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 99px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.idea-close:hover { background: var(--surface-hover); }
+.idea-sec {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 13px 15px;
+  margin-bottom: 10px;
+}
+.idea-sec-k {
+  font: 700 12.5px/1.3 var(--mono);
+  color: var(--accent-ink);
+  margin-bottom: 5px;
+}
+.idea-sec p { margin: 0; font-size: 14px; line-height: 1.52; color: var(--ink); }
+.idea-steps {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.52;
+  color: var(--ink);
+}
+.idea-steps li { margin-bottom: 5px; }
+.idea-steps li:last-child { margin-bottom: 0; }
+.idea-sheet-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.idea-sheet-foot .btn-primary { width: auto; flex: 1 1 220px; min-height: 44px; font-size: 14px; }
+.idea-sheet-foot .btn-secondary { flex: 0 1 auto; min-height: 44px; }
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(5, 9, 7, 0.88);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.lightbox.open { display: flex; }
+.lightbox-inner {
+  position: relative;
+  max-width: min(92vw, 820px);
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.lightbox img {
+  max-width: 100%;
+  max-height: 78vh;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  display: block;
+}
+.lightbox-cap { color: #F3F8F5; font-size: 14px; text-align: center; max-width: 640px; }
+.lightbox-close {
+  position: absolute;
+  top: -12px; right: -12px;
+  width: 38px; height: 38px;
+  border-radius: 99px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: #0E1613;
+  color: #FFFFFF;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 84px;
+  transform: translateX(-50%) translateY(12px);
+  background: var(--ink);
+  color: var(--canvas);
+  padding: 9px 16px;
+  border-radius: 99px;
+  font-size: 13.5px;
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 90;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+footer {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font: 500 12.5px/1.4 var(--mono);
+  color: var(--ink-3);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+@media (max-width: 980px) {
+  .layout { grid-template-columns: 1fr; gap: 14px; padding: 12px 14px 104px; overflow-x: clip; }
+  aside.rail { position: static; }
+  nav.toc, .rail-summary { display: none; }
+  .mob-quick-nav { display: flex; }
+  .mobile-dock { display: flex; }
+  .pill { white-space: normal; }
+  .hero { padding: 20px 18px; border-radius: 18px; }
+  .hero-bento, .grid-2, .grid-3, .param-group, .rules-bar, .steps-4, .roadmap-grid, .offer-tier-grid, .baskets, .rhythm-3 {
+    grid-template-columns: 1fr;
+  }
+  .cards-grid, .cards-grid.two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .summary-box, .bonus-gallery { padding: 18px 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    transition-duration: .001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+<div class="bg-wash" aria-hidden="true"></div>
+
+<div class="layout">
+
+  <!-- Боковая панель (ПК) / Верхняя шапка (телефон) -->
+  <aside class="rail">
+    <div class="panel brand-box">
+      <div class="brand-mark"><span class="brand-slash"></span> GREEN TRUCK</div>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Переключить тему">
+        <span id="themeIcon">🌙</span><span id="themeLabel">Тёмная</span>
+      </button>
+    </div>
+
+    <div class="mob-quick-nav" aria-label="Быстрый переход">
+      <a href="#offer">Условия</a>
+      <a href="#pilot">Пилот (4)</a>
+      <a href="#format">Формат работы</a>
+    </div>
+
+    <nav class="panel toc" aria-label="Разделы страницы">
+      <div class="toc-title">Разделы</div>
+      <a href="#sut" class="active"><span class="num">01</span> Суть и рынок 2026</a>
+      <a href="#offer"><span class="num">02</span> Условия для частников</a>
+      <a href="#pilot"><span class="num">03</span> Пилот (выбор каналов)</a>
+      <a href="#kontrol"><span class="num">04</span> Команда, воронка и аванс</a>
+      <a href="#masshtab"><span class="num">05</span> Карта задач (6–12 мес.)</a>
+      <a href="#format"><span class="num">06</span> Формат работы и оплата</a>
+      <a href="#itog"><span class="num">07</span> Отправить решения</a>
+    </nav>
+
+    <div class="panel rail-summary">
+      <div class="rs-label">Бюджет теста (Волна 1)</div>
+      <div class="rs-budget" id="railBudget">~22 000 ₽</div>
+      <div class="rs-meta" id="railCount">В пилоте: 4 из 8 каналов</div>
+      <a class="btn-primary" href="#itog">К отправке →</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- HERO -->
+    <header class="hero" id="sut">
+      <div class="kicker">Разбор 18.12.2026 · Москва и Санкт-Петербург · чтение ~4 мин</div>
+      <h1>Как собрать свой пул контейнеровозов в МСК и СПб без рулетки ATI.SU</h1>
+      <p class="lead">
+        После нашего звонка разобрал рынок контейнерных автоперевозок 2025–2026, проверил легальные каналы вне АТИ, доработал новые карточки для рассылки и собрал короткий план теста. Отметь нужные кнопки с телефона и внизу нажми «Отправить в WhatsApp».
+      </p>
+
+      <div class="priority-lock">
+        <strong>Главный приоритет не меняется:</strong> задача №1 сейчас — довести и сдать стабильную консоль (Фаза 1). По пилоту МСК/СПб до сдачи консоли делаю только быстрые шаги без ущерба срокам, а основной запуск даём сразу после приёмки консоли.
+      </div>
+
+      <div class="hero-bento">
+        <div class="bento-tile featured">
+          <div class="bt-val">~5%</div>
+          <div class="bt-lbl">Закрытий МСК/СПб сейчас даёт ATI.SU (по твоей оценке 18.12; точную базу снимем из 1С до старта). Частники уходят с биржи из-за кидков и отсрочек по 45 дней.</div>
+        </div>
+        <div class="bento-tile">
+          <div class="bt-val">10–13 тыс.</div>
+          <div class="bt-lbl">Перевозчиков могут покинуть рынок РФ в 2026 из-за дорогого лизинга (прогноз ATI.SU, 09.2026). Своих местных ИП нужно собирать сейчас.</div>
+        </div>
+        <div class="bento-tile">
+          <div class="bt-val">~22 тыс. ₽</div>
+          <div class="bt-lbl">Внешний бюджет на 14-дневный тест 4 базовых каналов Волны 1 (вилка 15–25 тыс. ₽, меняется по твоим кнопкам ниже).</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ДИАГНОСТИКА И РЫНОК -->
+    <section class="block">
+      <div class="sec-head">
+        <div class="sec-tag">Диагностика и рынок 2026</div>
+        <h2>Четыре причины, почему заявки МСК и СПб сейчас зависают</h2>
+        <p class="sec-lead">Если чинить только одну из них (например, просто нагнать телефоны или заменить людей без новых инструментов), бюджет и время сольются. Сработает только связка всех четырёх.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card reason-card">
+          <span class="pill no">Причина 1 · Внешний канал</span>
+          <h3>База южная, в МСК/СПб нас не знают</h3>
+          <p>Текущие 1 500 контактов в основном южные, южане возвращаются назад. Местные ИП Москвы и Питера (1–5 машин) сидят вне АТИ: на Авито, в закрытых чатах терминалов и у прямых экспедиторов.</p>
+        </article>
+        <article class="card reason-card">
+          <span class="pill wa">Причина 2 · Мотивация и привычки команды</span>
+          <h3>Логистам невыгодно и «не верится» качать МСК/СПб</h3>
+          <p>Южный рейс закрывается за 15 минут по знакомой базе и даёт гарантированную премию. Новый ИП в Питере или Москве требует часов холодного поиска за ту же ставку. Плюс старая установка «из Новороссийска на север машины не поставить», поэтому дальше ATI.SU дело не идёт.</p>
+        </article>
+        <article class="card reason-card">
+          <span class="pill wa">Причина 3 · Контроль процесса</span>
+          <h3>Заявки и отказы нигде не фиксируются</h3>
+          <p>Рассылка стояла с конца ноября (GREEN-API), питерские рейсы часто не выкладываются в чаты, а причины отказов теряются. Кейс Ростова показал: когда есть контроль выкладки, рейс закрывается за день.</p>
+        </article>
+        <article class="card reason-card">
+          <span class="pill in">Причина 4 · Предложение на входе</span>
+          <h3>Главные козыри не видны незнакомому ИП</h3>
+          <p>Ставка рыночная, и это честно. Но реальные плюсы Green Truck (<strong>предоплата, быстрая оплата, регулярный поток и 11 своих машин</strong>) пока не собраны в понятное предложение для частника.</p>
+        </article>
+      </div>
+
+      <div class="grid-2" style="margin-top:12px">
+        <div class="market-item">
+          <div class="mi-top">
+            <span class="pill wa">Лизинг и оборотка</span>
+            <span class="mi-num">2025–2026</span>
+          </div>
+          <h3>Частнику деньги нужны сегодня, не через 45 дней</h3>
+          <p>Солярка, М-11, «Платон» и дорогой лизинг давят на малые парки. Цифровые площадки задали планку: <strong>Fura</strong> даёт проверенным ИП аванс 50–90% на погрузке и остаток за 3 дня по ЭДО; <strong>Cargomart</strong> платит на следующий день по сканам.</p>
+          <span class="src">Forbes · PortNews · Fura · Cargomart · ATI.SU (09.2026)</span>
+        </div>
+        <div class="market-item">
+          <div class="mi-top">
+            <span class="pill ok">Скрытый козырь Green Truck</span>
+            <span class="mi-num">ФЗ-140 · 2026</span>
+          </div>
+          <h3>ГосЛог и ЭТрН вымывают серых посредников</h3>
+          <p>С марта 2026 обязателен реестр экспедиторов ГосЛог, с сентября стал обязательным ЭТрН. Частники боятся угнанных аккаунтов на АТИ. Белый экспедитор со своим парком (11 машин) вызывает доверие с первого звонка.</p>
+          <span class="src">ФЗ № 140-ФЗ · Saby · Astral · Roolz</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- УСЛОВИЯ ДЛЯ ПЕРЕВОЗЧИКОВ -->
+    <section class="block" id="offer">
+      <div class="sec-head">
+        <div class="sec-tag">Условия для частников МСК и СПб</div>
+        <h2>Чем Green Truck заберёт перевозчиков при рыночной ставке</h2>
+        <p class="sec-lead">Цифровые гиганты обезличены, а посредники с АТИ задерживают оплату и бросают машины в очередях на Бронке и Белом Расте. Сильная позиция Green Truck: <strong>скорость денег + живой экспедитор со своим парком 11 тягачей на юге и межгороде</strong> (знаем терминалы изнутри, а на локальные плечи МСК/СПб ищем постоянных местных партнёров).</p>
+      </div>
+
+      <div class="callout" style="margin-top:0">
+        <strong>Отметь 4 параметра до запуска рекламы:</strong> перевозчик верит конкретным цифрам и понятным правилам простоя до выезда, а не слову «быстро».
+      </div>
+
+      <div class="param-group">
+        <div class="param-card">
+          <span class="pc-title">1. Предоплата новому ИП (после проверки ИНН)</span>
+          <div class="pc-hint">Покрывает солярку и М-11 на первом рейсе, лимит согласуем с бухгалтерией</div>
+          <div class="chip-row" data-param="prepay">
+            <button type="button" class="chip" data-val="20–30% на топливо/М-11" aria-pressed="true">20–30% (топливо/М-11)</button>
+            <button type="button" class="chip" data-val="До 50% на погрузке" aria-pressed="false">До 50% на погрузке</button>
+            <button type="button" class="chip" data-val="Обсудим порог" aria-pressed="false">Обсудим порог</button>
+          </div>
+        </div>
+        <div class="param-card">
+          <span class="pc-title">2. Срок финальной оплаты (по сканам / ЭДО)</span>
+          <div class="pc-hint">Рабочая планка рынка 2026: от 1 до 5 банковских дней</div>
+          <div class="chip-row" data-param="payterm">
+            <button type="button" class="chip" data-val="1–3 рабочих дня" aria-pressed="true">1–3 рабочих дня</button>
+            <button type="button" class="chip" data-val="До 5 рабочих дней" aria-pressed="false">До 5 рабочих дней</button>
+            <button type="button" class="chip" data-val="Обсудим" aria-pressed="false">Обсудим</button>
+          </div>
+        </div>
+        <div class="param-card">
+          <span class="pc-title">3. Бонус своему водителю за приведённого ИП</span>
+          <div class="pc-hint">Платится строго после первого закрытого рейса, без авансового риска</div>
+          <div class="chip-row" data-param="refbonus">
+            <button type="button" class="chip" data-val="3 000 ₽ после 1-го рейса" aria-pressed="false">3 000 ₽</button>
+            <button type="button" class="chip" data-val="5 000 ₽ после 1-го рейса" aria-pressed="true">5 000 ₽</button>
+            <button type="button" class="chip" data-val="Обсудим" aria-pressed="false">Обсудим</button>
+          </div>
+        </div>
+        <div class="param-card">
+          <span class="pc-title">4. ГосЛог / ЭТрН и правила простоя в тексте</span>
+          <div class="pc-hint">Прозрачный простой на Бронке/Белом Расте сильно повышает отклик</div>
+          <div class="chip-row" data-param="goslog">
+            <button type="button" class="chip" data-val="Да, указываем ГосЛог/ЭТрН и простой" aria-pressed="false">Да, готовы указывать</button>
+            <button type="button" class="chip" data-val="Уточним статус и тариф простоя до запуска" aria-pressed="true">Уточним до запуска</button>
+          </div>
+        </div>
+      </div>
+
+      <details class="disclosure">
+        <summary>
+          <span>Посмотреть 3 готовых текста для Авито, ТГ-чатов и первого звонка</span>
+          <span class="sum-hint">Развернуть ▾</span>
+        </summary>
+        <div class="disc-body">
+          <div class="grid-3">
+            <div class="copy-box">
+              <div class="cb-head">Авито, Дром и первый экран бота</div>
+              «Свой контейнеровоз 20/40 фт в МСК или СПб? Прямые регулярные рейсы от Green Truck. У нас 11 своих тягачей на юге и межгороде, на локальные плечи ищем постоянных местных партнёров. Аванс на солярку после 5-мин проверки ИНН, расчёт за 1–3 дня и понятные правила простоя до выезда».
+            </div>
+            <div class="copy-box">
+              <div class="cb-head">Telegram-чаты портов и терминалов</div>
+              «Коллеги, ищем свой 40' на вывоз с [Бронки / Белого Раста]. Ставка рыночная, для новых ИП даём аванс на погрузке и закрываем расчёт за 1–3 дня. Правила простоя фиксируем в заявке заранее. Свой парк 11 машин, не посредники. ИНН для проверки даём сразу».
+            </div>
+            <div class="copy-box">
+              <div class="cb-head">Первый звонок логиста</div>
+              «Ставка в рынке без сказок, но даём аванс на топливо после быстрой проверки ИНН и платим за 1–3 дня по сканам. Пришлю наш ИНН для проверки в СБИС и 2 живых рейса на эту неделю с условиями простоя. Посмотрите без обязательств?»
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- КОНСТРУКТОР ПИЛОТА -->
+    <section class="block" id="pilot">
+      <div class="sec-head">
+        <div class="sec-tag">Конструктор пилота · старт на 14 дней</div>
+        <h2>4 главных канала Волны 1 (и ещё 4 в резерве)</h2>
+        <p class="sec-lead">Из 14 белых вариантов рынка оставил в первую волну 4 самых быстрых и дешёвых канала. Кнопки ниже сразу пересчитывают внешний бюджет теста.</p>
+      </div>
+
+      <!-- Витрина 6 чистых карточек рассылки -->
+      <div class="bonus-gallery">
+        <div class="bg-head">
+          <div>
+            <span class="pill ok" style="margin-bottom:7px">Как и обещал раньше · Готово к рассылке</span>
+            <h3>Новые продающие шаблоны карточек для WhatsApp / Telegram</h3>
+          </div>
+          <div class="seg-tabs" role="tablist" aria-label="Серии карточек">
+            <button type="button" class="seg-tab" role="tab" data-tab="bright" aria-selected="true">Яркая серия (4 шт.)</button>
+            <button type="button" class="seg-tab" role="tab" data-tab="kino" aria-selected="false">Кино-серия (2 шт.)</button>
+          </div>
+        </div>
+        <p>Помнишь, когда раньше обсуждали рассылку, ты просил сделать картинки ярче и заметнее? Разобрал твои референсы и подготовил шаблоны под Green Truck с реальными вывесками терминалов (<strong>Бронка</strong>, <strong>Белый Раст</strong>, <strong>ПКТ</strong>) и отключаемыми плашками <strong>«Предоплата»</strong> и <strong>«Оплата 1–3 дня»</strong> (если по клиенту аванс не нужен, логист просто снимает галочку). Нажми на любую карточку, чтобы открыть крупно:</p>
+
+        <!-- Серия 1 (по умолчанию): Яркая серия — 4 чистые карточки -->
+        <div class="cards-grid" id="tabBright">
+          <button type="button" class="preview-thumb" data-full="img/01-yarkiy-spb-msk-4x5.jpg" data-cap="Яркая серия 1 · СПб → Москва (4:5): акцент на ставку, предоплату и быстрый расчёт">
+            <div class="img-wrap"><img src="img/01-yarkiy-spb-msk-4x5.jpg" alt="Карточка СПб Москва" loading="lazy"></div>
+            <div class="pt-cap">1. Яркий маршрут<span class="pt-sub">4:5 · СПб → МСК</span></div>
+          </button>
+          <button type="button" class="preview-thumb" data-full="img/02-terminal-bronka-1x1.jpg" data-cap="Яркая серия 2 · Терминал Бронка → Гатчина (1:1): вывеска порта и статус готовности">
+            <div class="img-wrap"><img src="img/02-terminal-bronka-1x1.jpg" alt="Карточка Терминал Бронка" loading="lazy"></div>
+            <div class="pt-cap">2. У терминала<span class="pt-sub">1:1 · Бронка</span></div>
+          </button>
+          <button type="button" class="preview-thumb" data-full="img/03-dinamika-ref-2x3.jpg" data-cap="Яркая серия 3 · Новороссийск → СПб (2:3): реф 40' и условия предоплаты">
+            <div class="img-wrap"><img src="img/03-dinamika-ref-2x3.jpg" alt="Карточка реф 40 футов" loading="lazy"></div>
+            <div class="pt-cap">3. Диагональ<span class="pt-sub">2:3 · Реф 40'</span></div>
+          </button>
+          <button type="button" class="preview-thumb" data-full="img/04-infoposter-pkt-16x9.jpg" data-cap="Яркая серия 4 · Сложный рейс ПКТ (16:9): вывоз, 2 точки СВХ, ВТТ">
+            <div class="img-wrap"><img src="img/04-infoposter-pkt-16x9.jpg" alt="Инфо-постер вывоз ПКТ" loading="lazy"></div>
+            <div class="pt-cap">4. Сложный рейс<span class="pt-sub">16:9 · ПКТ · 2 точки</span></div>
+          </button>
+        </div>
+
+        <!-- Серия 2: Кино-серия — 2 безупречные карточки -->
+        <div class="cards-grid two-col hidden" id="tabKino">
+          <button type="button" class="preview-thumb" data-full="img/05-kino-spb-msk-4x5.jpg" data-cap="Кино-серия 1 · СПб → Москва (4:5): объёмная типографика, порт и металлические шильдики оплаты">
+            <div class="img-wrap"><img src="img/05-kino-spb-msk-4x5.jpg" alt="Кино-карточка СПб Москва" loading="lazy"></div>
+            <div class="pt-cap">1. Портовый постер<span class="pt-sub">4:5 · СПб → МСК</span></div>
+          </button>
+          <button type="button" class="preview-thumb" data-full="img/08-kino-bely-rast-1x1.jpg" data-cap="Кино-серия 2 · ТЛЦ Белый Раст → Москва (1:1): вид из диспетчерской с накладными">
+            <div class="img-wrap"><img src="img/08-kino-bely-rast-1x1.jpg" alt="Кино-карточка Белый Раст" loading="lazy"></div>
+            <div class="pt-cap">2. ТЛЦ Белый Раст<span class="pt-sub">1:1 · Диспетчерская</span></div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Правила эксперимента и первые 72 часа -->
+      <div class="rules-bar">
+        <div class="rule-tile">
+          <div class="rt-k">Первые 72 часа (до траты денег)</div>
+          <p>1) Продлить GREEN-API. 2) Снять базу из 1С: какие ИНН и сколько рейсов МСК/СПб были за 12 мес. 3) Согласовать с бухгалтерией лимит первой предоплаты (НДС / ИП без НДС) и 1 ответственного за ответ за 30 мин.</p>
+        </div>
+        <div class="rule-tile">
+          <div class="rt-k">Критерий успеха (14 дней)</div>
+          <p>Цель теста (рабочая гипотеза): получить <strong>от 15 проверенных ИП</strong> с контейнеровозами в МСК/СПб и <strong>2–3 первых закрытых рейса</strong> без повышения ставки выше рынка.</p>
+        </div>
+        <div class="rule-tile">
+          <div class="rt-k">Стоп-правило и потолок риска</div>
+          <p>Потолок внешнего бюджета на 14 дней: <strong>до 22 тыс.&nbsp;₽</strong>. Если канал дал меньше 3 целевых контактов за 2 недели, выключаем без долива. Если контакты есть, а рейсов 0, разбираем причины отказов.</p>
+        </div>
+      </div>
+
+      <!-- 4 главных канала Волны 1 -->
+      <div class="stack" id="channelsWave1"></div>
+
+      <!-- Раскрывашка: Волна 2 (ещё 4 канала) -->
+      <details class="disclosure">
+        <summary>
+          <span>Волна 2: ещё 4 канала после проверки первых 30 откликов (можно отметить сейчас)</span>
+          <span class="sum-hint">4 канала ▾</span>
+        </summary>
+        <div class="disc-body">
+          <div class="stack" id="channelsWave2"></div>
+        </div>
+      </details>
+
+      <!-- Отдельный видимый блок: 6 моделей на рост (2 компактные вкладки по 3 карточки) -->
+      <div class="card" style="margin-top:16px;border-color:var(--accent-border)">
+        <div class="bg-head" style="margin-bottom:8px">
+          <div>
+            <span class="pill ok" style="margin-bottom:8px">Нестандартные ходы · Почти никто не делает</span>
+            <h3 style="margin:0;font-size:19px">6 сильных моделей на рост (выбери, что обсудим)</h3>
+          </div>
+          <div class="seg-tabs idea-tabs" id="ideaTabs" role="tablist" aria-label="Группы идей роста">
+            <button type="button" class="idea-tab" role="tab" data-idea-tab="models" aria-selected="true">Системные модели (3)</button>
+            <button type="button" class="idea-tab" role="tab" data-idea-tab="tools" aria-selected="false">Инструменты (3)</button>
+          </div>
+        </div>
+        <p style="margin:0 0 12px;font-size:14px;color:var(--ink-2)">Нажми на любую карточку, чтобы за 30 секунд увидеть шаги, защиту от рисков и стоп-правило. Понравившиеся сразу добавляются в сообщение для WhatsApp:</p>
+        <div id="growthIdeasGrid">
+          <div class="grid-3" id="ideaPaneModels">
+            <div class="copy-box idea-card" data-idea="local_disp">
+              <div>
+                <div class="cb-head">Модель 1 · Локальный диспетчер СПб/МО</div>
+                Опытный местный диспетчер с базой 50–150 ИП и доступом в чаты портов заходит на наши грузы за долю. Все ИНН и оплаты строго через Green Truck.
+              </div>
+              <button type="button" class="idea-more" data-open-idea="local_disp">В чём суть? Подробнее →</button>
+            </div>
+            <div class="copy-box idea-card" data-idea="fleet_pools">
+              <div>
+                <div class="cb-head">Модель 2 · Пулы парков 5–20 машин</div>
+                5–8 рамочных договоров с малыми парками МО/ЛО дают 40–80 машин с готовым НДС/ЭДО и меньшим риском на авансе. Плюс обмен обратками с югом.
+              </div>
+              <button type="button" class="idea-more" data-open-idea="fleet_pools">В чём суть? Подробнее →</button>
+            </div>
+            <div class="copy-box idea-card" data-idea="lease_shield">
+              <div>
+                <div class="cb-head">Модель 3 · «Лизинговый щит» (Волна 2)</div>
+                8–12 проверенных ИП держат приоритет подачи №1 за предсказуемую загрузку и расчёт за 2 дня до даты лизинга. Строго после замера потока в 1С.
+              </div>
+              <button type="button" class="idea-more" data-open-idea="lease_shield">В чём суть? Подробнее →</button>
+            </div>
+          </div>
+          <div class="grid-3 hidden" id="ideaPaneTools">
+            <div class="copy-box idea-card" data-idea="svetofor">
+              <div>
+                <div class="cb-head">Идея 1 · Бот «Светофор терминалов»</div>
+                Водители 1 кнопкой отмечают очередь на Бронке и Белом Расте, видят живую сводку коллег, а между сводками идут прямые рейсы Green Truck.
+              </div>
+              <button type="button" class="idea-more" data-open-idea="svetofor">В чём суть? Подробнее →</button>
+            </div>
+            <div class="copy-box idea-card" data-idea="etrn">
+              <div>
+                <div class="cb-head">Идея 2 · Помощь ИП с ЭТрН за 15 мин</div>
+                У половины частников 45+ паника от ЭТрН. Помочь оформить первый электронный рейс и быстро заплатить = получить лояльного ИП на годы.
+              </div>
+              <button type="button" class="idea-more" data-open-idea="etrn">В чём суть? Подробнее →</button>
+            </div>
+            <div class="copy-box idea-card" data-idea="dealers">
+              <div>
+                <div class="cb-head">Идея 3 · Дилеры КТК и лизинг</div>
+                Покупатель нового контейнеровоза получает «сертификат на первые рейсы с авансом на солярку» и приходит к тебе раньше биржи.
+              </div>
+              <button type="button" class="idea-more" data-open-idea="dealers">В чём суть? Подробнее →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Раскрывашка: Что не берём (завершает секцию, логика NOW -> NEXT -> LATER -> NOT NOW) -->
+      <details class="disclosure">
+        <summary>
+          <span>Что осознанно НЕ берём в первые недели (базы ГАИ, Директ/TG Ads, робот-обзвонщик)</span>
+          <span class="sum-hint">3 пункта ▾</span>
+        </summary>
+        <div class="disc-body">
+          <div class="grid-3">
+            <div class="copy-box">
+              <div class="cb-head" style="color:var(--bad-ink)">Не берём · Базы ГАИ / слитые ПД</div>
+              Уголовные риски, отсёк сразу. Белая альтернатива в Волне 2: открытый Федресурс (лизинг контейнеровозов).
+            </div>
+            <div class="copy-box">
+              <div class="cb-head" style="color:var(--bad-ink)">Не берём · Директ и Telegram Ads</div>
+              Порог теста 80–150 тыс. ₽/мес. Имеет смысл только после проверки условий на дешёвых каналах.
+            </div>
+            <div class="copy-box">
+              <div class="cb-head" style="color:var(--bad-ink)">Не берём · Робот-обзвонщик</div>
+              От 45 тыс. ₽ на старте, а водители за рулём сразу бросают трубку роботу.
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- ЗАЩИТА ВОРОНКИ, КОМАНДА И ПРЕДОПЛАТА -->
+    <section class="block" id="kontrol">
+      <div class="sec-head">
+        <div class="sec-tag">Команда, прозрачность и безопасность</div>
+        <h2>Как оживить логистов, не терять отклики и защитить предоплату</h2>
+        <p class="sec-lead">Новый поток бесполезен, если логистам невыгодно им заниматься или аванс уходит мошеннику. С первого дня работают 4 правила защиты и 4 рабочих рычага вовлечения команды:</p>
+      </div>
+
+      <div class="steps-4">
+        <div class="step-box">
+          <div class="step-num">01</div>
+          <h3>Единая точка входа до логиста</h3>
+          <p>Все каналы (Авито, QR водителей, наклейки, чаты) ведут в простой бот, который первым записывает <strong>источник, телефон, ИНН, город и тип прицепа</strong>. Запись нельзя затереть.</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">02</div>
+          <h3>Безопасный аванс + бухгалтерия</h3>
+          <p>До предоплаты новому ИП идёт проверка ИНН за 5 минут (стаж, суды, долги, лизинг техники) + жёсткий лимит на первый рейс (только на топливо/М-11) и согласованный с бухгалтерией порядок по НДС/УСН.</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">03</div>
+          <h3>Ответ за 30 минут и резервный перехват</h3>
+          <p>Логисты получают не «холодный телефон», а готового проверенного ИП, а <strong>их премия не режется</strong>. Если за 30 мин отклик не взят, он уходит резервному ответственному (Антону).</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">04</div>
+          <h3>Короткая сводка каждую пятницу</h3>
+          <p>Раз в неделю ты видишь на 1 экране: сколько ИП пришло с каждого канала, сколько закрыли первый рейс, среднее время ответа и топ-3 причины отказов.</p>
+        </div>
+      </div>
+
+      <!-- 4 рабочих рычага оживления команды без увольнения всего отдела -->
+      <div class="card" style="margin-top:16px;border-color:var(--accent-border)">
+        <div style="margin-bottom:12px">
+          <span class="pill ok" style="margin-bottom:8px">Вместо массовых увольнений и ручных пинков</span>
+          <h3 style="margin:0 0 6px;font-size:19px">Как включить вовлечённость логистов по МСК/СПб (4 рабочих рычага)</h3>
+          <p style="margin:0;font-size:14px;color:var(--ink-2)">Ты сам точно заметил на звонке: человек без старых «ограничителей в голове» просто берёт понятную схему и закрывает рейс. Но увольнять весь отдел рискованно (может просесть юг), а новых людей старый процесс через 2 месяца сделает такими же. Нажми на любой рычаг ниже, чтобы посмотреть механику и защиту от рисков:</p>
+        </div>
+        <div class="grid-2" id="teamLeversGrid">
+          <div class="copy-box idea-card" data-idea="team_pod">
+            <div>
+              <div class="cb-head">Рычаг 1 · Пилотная ячейка (1–2 человека под МСК/СПб)</div>
+              Не ломаем весь отдел разом. Выделяем 1 голодного логиста внутри или 1 новичка без «южных привычек» чисто под МСК/СПб с готовым потоком из бота и скриптом. Его первые 5–10 закрытых рейсов сломают миф «это невозможно» для всех остальных.
+            </div>
+            <button type="button" class="idea-more" data-open-idea="team_pod">Как внедрить? Подробнее →</button>
+          </div>
+          <div class="copy-box idea-card" data-idea="team_boost">
+            <div>
+              <div class="cb-head">Рычаг 2 · Временный буст-бонус за нового ИП (60 дней)</div>
+              Разовая доплата логисту (ориентир 1 500–2 500 ₽ из маржи нового рейса) за каждого нового ИП МСК/СПб, доведённого до первого закрытого рейса. Платится строго по факту и на 2 месяца снимает перекос «на юге проще».
+            </div>
+            <button type="button" class="idea-more" data-open-idea="team_boost">Как внедрить? Подробнее →</button>
+          </div>
+          <div class="copy-box idea-card" data-idea="team_split">
+            <div>
+              <div class="cb-head">Рычаг 3 · Разделение ролей: система ищет, логист закрывает</div>
+              Холодный поиск и ведение рейса это две разные работы. Когда бот и каналы сами приводят тёплого ИП с ИНН и прицепом, у логиста исчезает страх чистого листа, а работа сводится к понятному 5-минутному звонку.
+            </div>
+            <button type="button" class="idea-more" data-open-idea="team_split">Как внедрить? Подробнее →</button>
+          </div>
+          <div class="copy-box idea-card" data-idea="team_board">
+            <div>
+              <div class="cb-head">Рычаг 4 · Открытое табло скорости вместо разносов</div>
+              Вместо ручных разборов раз в месяц — спокойное недельное табло на 3 цифры: выкладка в чаты за 30 мин, время ответа на отклик и число закрытых новых ИП. Защищает тех, кто реально работает, и за 14 дней показывает, кто сидит «для вида».
+            </div>
+            <button type="button" class="idea-more" data-open-idea="team_board">Как внедрить? Подробнее →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАРТА ЗАДАЧ НА 6-12 МЕСЯЦЕВ -->
+    <section class="block" id="masshtab">
+      <div class="sec-head">
+        <div class="sec-tag">Вся картина задач Green Truck (6–12 мес.)</div>
+        <h2>От разовых правок к управляемой системе компании</h2>
+        <p class="sec-lead">На встречах 13 и 18 декабря ты назвал 6 крупных задач. Они связаны в один узел, и каждую нужно доводить до понятного эффекта в деньгах или времени:</p>
+      </div>
+
+      <div class="roadmap-grid">
+        <div class="rm-item">
+          <div class="rm-step">Шаг 1 · Приоритет №1 сейчас</div>
+          <h3>Консоль и мотивация (Фаза 1)</h3>
+          <p>Довожу стабильную серверную консоль и точный расчёт прибыли/мотивации с 1С.</p>
+          <div class="rm-gain"><b>Что даёт:</b> реальная картина бизнеса за 3 минуты в день без ручных сверок.</div>
+        </div>
+        <div class="rm-item">
+          <div class="rm-step">Шаг 2 · Пилот 14 дней</div>
+          <h3>Перевозчики МСК/СПб + рассылка</h3>
+          <p>Запуск выбранных каналов, новых карточек рассылки, бота проверки ИНН и сквозного учёта по ИНН в 1С.</p>
+          <div class="rm-gain"><b>Что даёт:</b> закрытие горящих заявок действующих клиентов и своя база местных ИП.</div>
+        </div>
+        <div class="rm-item">
+          <div class="rm-step">Шаг 3 · После консоли</div>
+          <h3>Обследование процессов в офисе</h3>
+          <p>Опросники, интервью с отделами, разграничение зон ответственности и уборка дублей работы.</p>
+          <div class="rm-gain"><b>Что даёт:</b> меньше ручного тушения пожаров на тебе и готовый фундамент под автоматизацию.</div>
+        </div>
+        <div class="rm-item">
+          <div class="rm-step">Шаг 4 · Законы 2026</div>
+          <h3>ЭТрН, ГосЛог и автопроверка ИНН</h3>
+          <p>Настройка ЭТрН с провайдерами и автоматическая проверка новых контрагентов по твоим правилам.</p>
+          <div class="rm-gain"><b>Что даёт:</b> закрытие ЭТрН без отдельного человека (~65 тыс. ₽ + налоги ≈ 85 тыс. ₽/мес затрат).</div>
+        </div>
+        <div class="rm-item">
+          <div class="rm-step">Шаг 5 · Свой транспорт</div>
+          <h3>Собственный парк 11 машин («как Завгар»)</h3>
+          <p>Связка 1С, ГЛОНАСС и расходов бухгалтерии с ежедневным учётом по каждой машине и водителю.</p>
+          <div class="rm-gain"><b>Что даёт:</b> видно, какие 2–3 машины или плеча съедают прибыль на простоях и топливе.</div>
+        </div>
+        <div class="rm-item">
+          <div class="rm-step">Шаг 6 · Фундамент</div>
+          <h3>Переезд на новую 1С и единый учёт расходов</h3>
+          <p>Сопровождение переезда, контроль подрядчиков и сбор всех доходов/расходов (включая связь и рутину бухгалтерии).</p>
+          <div class="rm-gain"><b>Что даёт:</b> переход без потери данных, сбоя мотивации и переплат интеграторам за переделку.</div>
+        </div>
+      </div>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Как обычно закрывают такой объём (рынок РФ 2025–2026)</th>
+              <th>Затраты в месяц</th>
+              <th>Главный нюанс</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Внешние подрядчики (1С + разработка по задачам)</strong></td>
+              <td class="mono">250 000 – 500 000 ₽</td>
+              <td>2–3 месяца на погружение в твою 1С и мотивацию; за каждое изменение отдельный счёт.</td>
+            </tr>
+            <tr>
+              <td><strong>1 руководитель автоматизации (регионы, hh.ru)</strong></td>
+              <td class="mono">150 000 – 280 000 ₽</td>
+              <td>Обычно ставит задачи подрядчикам, а код, ботов и интеграции руками не собирает.</td>
+            </tr>
+            <tr class="highlight">
+              <td><strong>Валерий внутри Green Truck</strong></td>
+              <td class="mono">База + % от эффекта</td>
+              <td>Уже знаю архитектуру твоей 1С и мотивации. За счёт современных ИИ-инструментов в одного закрываю скорость небольшой команды (аналитика, код, боты, упаковка материалов) без раздувания ФОТ.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ФОРМАТ РАБОТЫ И ОПЛАТА -->
+    <section class="block" id="format">
+      <div class="sec-head">
+        <div class="sec-tag">Партнёрский формат (как обсуждали 13 декабря)</div>
+        <h2>Предложение по формату работы и оплате</h2>
+        <p class="sec-lead">
+          13 декабря ты сам сформулировал правильный принцип: стабильная база + процент с реального, измеримого эффекта для компании. Ниже схема, в которой защищены обе стороны и нет риска «платить впустую».
+        </p>
+      </div>
+
+      <div class="card">
+        <p style="margin:0 0 12px;font-size:15px">
+          <strong>1. Чистый переход:</strong> сначала довожу и сдаю текущую консоль (Фаза 1), закрываем расчёт по прежней договорённости. После этого перехожу на постоянный формат с включением в задачи компании (офис, обследование, пилот МСК/СПб, ЭТрН, свой парк, новая 1С).
+        </p>
+        <p style="margin:0 0 6px;font-size:15px">
+          <strong>2. Фиксированная база:</strong> отметь вариант, который считаешь комфортным, или оставь пустым (тогда просто обсудим на встрече).
+        </p>
+
+        <div class="offer-tier-grid" id="salaryOptions">
+          <button type="button" class="tier-btn" data-salary="База 140 000 ₽/мес (чистыми) + % от эффекта" aria-pressed="false">
+            <span class="pill ok">Рабочий вариант</span>
+            <div class="tb-price">140 000 ₽/мес</div>
+            <div class="tb-name">Фиксированная база + %</div>
+            <div class="tb-desc">Полное включение по всем 6 направлениям. Для ориентира: автоматизация ЭТрН (~85 тыс. ₽/мес) + 6–8 новых рейсов МСК/СПб перекрывают базу.</div>
+          </button>
+          <button type="button" class="tier-btn" data-salary="Ступенька: 120 000 ₽ первые 2 мес → 140 000 ₽ с 3-го мес + %" aria-pressed="false">
+            <span class="pill wa">Мягкий вход</span>
+            <div class="tb-price">120 → 140 тыс. ₽</div>
+            <div class="tb-name">Ступенька на 2 месяца + %</div>
+            <div class="tb-desc">120 000 ₽/мес первые 2 месяца (на запуск пилота МСК/СПб и обследование), с 3-го месяца выход на 140 000 ₽/мес.</div>
+          </button>
+          <button type="button" class="tier-btn" data-salary="Обсудить цифры базы и % на созвоне" aria-pressed="false">
+            <span class="pill ne">Личный разговор</span>
+            <div class="tb-price">Обсудим лично</div>
+            <div class="tb-name">Согласовать на встрече</div>
+            <div class="tb-desc">Модель «база + % от эффекта» подходит, а конкретные цифры и оформление (ИП / самозанятость / штат) зафиксируем на созвоне.</div>
+          </button>
+        </div>
+
+        <p style="margin:16px 0 8px;font-size:15px">
+          <strong>3. Переменная часть (% только с подтверждённых денег):</strong>
+        </p>
+        <div class="baskets">
+          <div class="basket">
+            <div class="bk-pct">10%</div>
+            <h3>Новая маржа МСК/СПб</h3>
+            <p>От валовой маржи Green Truck по рейсам <strong>новых</strong> ИП (ИНН не было в рейсах 12 мес.) в течение 12 мес. <strong>Премия логистов не режется.</strong></p>
+          </div>
+          <div class="basket">
+            <div class="bk-pct">15–20%</div>
+            <h3>Прямая экономия ФОТ</h3>
+            <p>На 12 мес. после запуска (например, ЭТрН без ручной ставки ~65 тыс. + налоги ≈ 85 тыс. ₽/мес; 80%+ экономии остаётся компании навсегда).</p>
+          </div>
+          <div class="basket">
+            <div class="bk-pct">Вехи / Рост</div>
+            <h3>Свой парк и новая 1С</h3>
+            <p>Согласованная премия за сдачу крупного модуля в срок или % от подтверждённого прироста прибыли (по твоей логике от 13.12).</p>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Как считаем «До / После» без споров:</strong> до старта снимаем и фиксируем снимок всех ИНН из 1С за последние 12 мес. и 1-страничный лист базовых расходов. Процент идёт только с цифр, которые ты сам подтвердил при сверке. Внешние сервисы (API, GREEN-API, KIE AI, рекламный бюджет тестов) компания оплачивает отдельно, как договаривались 13 декабря.
+        </div>
+
+        <div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--line)">
+          <h3>3 правила прозрачности (чтобы ты каждый месяц видел, за что платишь)</h3>
+          <div class="rhythm-3">
+            <div class="rhythm-box">
+              <div class="rb-freq">До старта задачи</div>
+              <h3>План по шагам</h3>
+              <p>По каждой инициативе (включая обследование) заранее фиксируем этапы, сроки и понятный итог, по которому принимаем работу.</p>
+            </div>
+            <div class="rhythm-box">
+              <div class="rb-freq">Пятница 5 мин · Месяц 30 мин</div>
+              <h3>Короткий отчёт и демо</h3>
+              <p>В пятницу 4 строки прогресса; раз в месяц живой показ всего, что заработало, сверка «До/После» и твоё утверждение приоритетов на следующий месяц.</p>
+            </div>
+            <div class="rhythm-box">
+              <div class="rb-freq">Актив компании</div>
+              <h3>Всё остаётся в Green Truck</h3>
+              <p>Код, схемы процессов, доступы и инструкции сразу хранятся в общем трекере компании (позже встроим внутрь платформы), без привязки к одному человеку.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ИТОГ И ОТПРАВКА В WHATSAPP -->
+    <section class="block" id="itog">
+      <div class="sec-head">
+        <div class="sec-tag">Фиксация решений</div>
+        <h2>Проверь свой выбор и отправь в WhatsApp</h2>
+        <p class="sec-lead">Все отметки сохраняются в браузере. Кнопка ниже соберёт готовое сообщение: останется выбрать мой чат в WhatsApp и нажать «Отправить».</p>
+      </div>
+
+      <div class="summary-box">
+        <div class="summary-top">
+          <div class="summary-kpis">
+            <div class="sk-item">
+              <div class="sk-l">Каналов в пилот</div>
+              <div class="sk-v acc" id="sumPilotCount">4 из 8</div>
+            </div>
+            <div class="sk-item">
+              <div class="sk-l">Внешний бюджет теста</div>
+              <div class="sk-v" id="sumBudget">~22 000 ₽</div>
+            </div>
+            <div class="sk-item">
+              <div class="sk-l">Формат работы</div>
+              <div class="sk-v" id="sumSalary" style="font-size:16px;padding-top:4px">Обсудим на созвоне</div>
+            </div>
+          </div>
+          <button type="button" class="btn-secondary" id="resetBtn" style="min-height:38px;padding:6px 13px;font-size:13px">Сбросить отметки</button>
+        </div>
+
+        <label for="generalNote" style="display:block;font-weight:700;font-size:14px;margin-bottom:6px">Общий комментарий или правки (можно голосом с телефона):</label>
+        <textarea id="generalNote" class="general-note" placeholder="Например: когда удобно созвониться, уточнения по лимиту предоплаты или по горящим заявкам МСК/СПб..."></textarea>
+
+        <div style="font:700 12.5px/1.3 var(--mono);color:var(--ink-3)">Текст сообщения для WhatsApp:</div>
+        <div class="preview-msg" id="msgPreview"></div>
+
+        <div class="actions-row">
+          <a class="btn-primary" id="waSendBtn" href="#" target="_blank" rel="noopener">
+            Отправить решения Валерию в WhatsApp ↗
+          </a>
+          <button type="button" class="btn-secondary" id="copyBtn">Скопировать текст</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>GREEN TRUCK · INI-01 (МСК/СПб) · 18.12.2026</span>
+      <span>Только для внутреннего согласования · noindex</span>
+    </footer>
+  </main>
+</div>
+
+<!-- Мобильный док -->
+<div class="mobile-dock" aria-label="Сводка пилота">
+  <div class="md-info">
+    <span id="mobCount">В пилоте: 4 из 8 · формат на шаге 6</span>
+    <b id="mobBudget">~22 000 ₽</b>
+  </div>
+  <a class="btn-primary" href="#itog">К отправке →</a>
+</div>
+
+<!-- Модальное окно подробного разбора идеи роста -->
+<div class="idea-modal" id="ideaModal" role="dialog" aria-modal="true" aria-labelledby="ideaModalTitle">
+  <div class="idea-sheet">
+    <div class="idea-sheet-head">
+      <div>
+        <span class="pill ok" id="ideaModalBadge">Идея роста</span>
+        <h3 id="ideaModalTitle">Разбор идеи</h3>
+      </div>
+      <button type="button" class="idea-close" id="ideaClose" aria-label="Закрыть окно">×</button>
+    </div>
+    <div class="idea-sec">
+      <div class="idea-sec-k" id="ideaSec1K">В чём боль перевозчика</div>
+      <p id="ideaPain"></p>
+    </div>
+    <div class="idea-sec">
+      <div class="idea-sec-k" id="ideaSec2K">Как это работает по шагам</div>
+      <ol class="idea-steps" id="ideaSteps"></ol>
+    </div>
+    <div class="idea-sec">
+      <div class="idea-sec-k" id="ideaSec3K">Что это даёт Green Truck</div>
+      <p id="ideaGain"></p>
+    </div>
+    <div class="idea-sec">
+      <div class="idea-sec-k" id="ideaSec4K">Как проверить малым шагом и какой риск</div>
+      <p id="ideaTest"></p>
+    </div>
+    <div class="idea-sheet-foot">
+      <button type="button" class="btn-primary" id="ideaTogglePick">Отметить «Интересно обсудить»</button>
+      <button type="button" class="btn-secondary" id="ideaDoneBtn">Закрыть</button>
+    </div>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр карточки">
+  <div class="lightbox-inner">
+    <button type="button" class="lightbox-close" id="lbClose" aria-label="Закрыть">×</button>
+    <img id="lbImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" alt="Предпросмотр карточки">
+    <div class="lightbox-cap" id="lbCap"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  const STORAGE_KEY = 'gt_ini01_sasha_v3';
+
+  const CHANNELS = [
+    {
+      id: 'H01',
+      wave: 1,
+      name: 'Реанимация рассылки GREEN-API + правило выкладки МСК/СПб за 30 мин',
+      layer: 'Волна 1 · Фундамент',
+      tagClass: 'ok',
+      budget: 3000,
+      budgetLabel: '~3 000 ₽',
+      days: '2 дня',
+      goal: 'Быстрая победа',
+      desc: 'Продлеваем GREEN-API (WhatsApp/Max), подключаем новые шаблоны карточек выше и фиксируем простое правило: каждая заявка МСК/СПб уходит в профильные группы за 30 минут.',
+      xray: {
+        risk: 'Старые чаты в основном южные, логисты забудут выкладывать север, а частые рассылки могут загнать номер в бан.',
+        guard: 'Добавляем целевые группы МСК/СПб, шлём мягкими порциями на отдельный номер, а бот считает выкладки за 30 минут.',
+        stopRule: 'За 14 дней меньше 3 новых контактов по МСК/СПб: оставляем канал только на текущую базу.'
+      },
+      defaultDecision: 'pilot'
+    },
+    {
+      id: 'H12',
+      wave: 1,
+      name: 'Рефералка «Приведи коллегу» для 11 своих водителей (твоя идея)',
+      layer: 'Волна 1 · Офлайн + QR',
+      tagClass: 'ok',
+      budget: 1000,
+      budgetLabel: '~1 000 ₽ риска',
+      days: '3 дня',
+      goal: 'Гипотеза: 10–20 ИП',
+      desc: 'Делаю каждому водителю личную QR-визитку и ссылку в боте. Водители общаются в закрытых чатах и 15-м канале рации. Бонус 3–5 тыс. ₽ платится строго после первого закрытого рейса приведённого ИП.',
+      xray: {
+        risk: 'Водители поостерегутся звать знакомых из-за страха подвести их по оплате или просто забудут о бонусе через неделю.',
+        guard: 'Выдаём понятные условия простоя заранее, платим бонус сразу после 1-го рейса, а ИНН сверяем с базой 1С.',
+        stopRule: 'За 14 дней меньше 2 новых ИП: не дёргаем водителей, оставляем бонус фоном.'
+      },
+      defaultDecision: 'pilot'
+    },
+    {
+      id: 'H04',
+      wave: 1,
+      name: 'Входящие объявления на Авито и Дром («Постоянные рейсы 20/40 фт»)',
+      layer: 'Волна 1 · Входящий поток',
+      tagClass: 'in',
+      budget: 12000,
+      budgetLabel: '~12 000 ₽',
+      days: '3 дня',
+      goal: 'Гипотеза: 20–35 ИП',
+      desc: 'Запускаю прямые объявления от экспедитора со своим парком 11 машин, авансом на солярку и быстрым расчётом. Горячие местные собственники МСК/СПб сразу попадают в бот с фиксацией ИНН и прицепа.',
+      xray: {
+        risk: 'Бюджет 12 тыс. ₽ легко слить на посредников и водителей без техники, а при долгом ответе ИП уйдёт.',
+        guard: 'Ведём отклики в бот с фильтром «свой 20/40 фт + ИНН» и таймером ответа логиста 30 минут.',
+        stopRule: 'За 14 дней меньше 5 проверенных ИП или цена контакта выше 2 000 ₽: меняем текст или гасим.'
+      },
+      defaultDecision: 'pilot'
+    },
+    {
+      id: 'H13',
+      wave: 1,
+      name: 'Наклейки с QR-кодом на твои 11 машин (докрутка идеи Антона)',
+      layer: 'Волна 1 · Офлайн + QR',
+      tagClass: 'wa',
+      budget: 6000,
+      budgetLabel: '~6 000 ₽ печать',
+      days: '6 дней',
+      goal: 'Пассивно на 12 мес.',
+      desc: 'Для теста клеим износостойкие наклейки с крупным QR («Грузы МСК/СПб · Аванс») только на свои 11 машин, без доплат подрядчикам на старте. Работают в очередях терминалов, а метка ссылки точно покажет число переходов.',
+      xray: {
+        risk: 'Мелкий или грязный QR не считают, а часть своих машин редко заезжает в очереди МСК и СПб.',
+        guard: 'Клеим крупный QR с коротким телефоном на видное место только на машины, идущие на север.',
+        stopRule: 'За 30 дней меньше 5 сканов по метке ссылки: новые партии не печатаем и подрядчикам не клеим.'
+      },
+      defaultDecision: 'pilot'
+    },
+    {
+      id: 'H03',
+      wave: 2,
+      name: 'Легальный сбор открытых объявлений собственников (Авито / Дром / Перевозка24)',
+      layer: 'Волна 2 · Автоматизация',
+      tagClass: 'in',
+      budget: 5000,
+      budgetLabel: '~5 000 ₽',
+      days: '5 дней',
+      goal: 'Гипотеза: 30–50 ИП',
+      desc: 'Скрипт собирает открытые коммерческие объявления владельцев 20/40 фт контейнеровозов в МСК/СПб, отсекает посредников и отправляет приглашение в закрытую ленту Green Truck. Тёплым откликам из бота звонит назначенный ответственный логист.',
+      xray: {
+        risk: 'Половина номеров окажется посредниками или подменными, а холодные сообщения без живого рейса примут за спам.',
+        guard: 'Отсекаем посредников по профилю, пишем с двумя живыми рейсами, а звонит логист только тёплым откликам.',
+        stopRule: 'За 14 дней отклик ниже 5% или меньше 3 проверенных ИП: скрипт выключаем без доработок.'
+      },
+      defaultDecision: 'later'
+    },
+    {
+      id: 'H06',
+      wave: 2,
+      name: 'Отраслевые Telegram-чаты портов и терминалов (Бронка, ПКТ, Шушары, Белый Раст)',
+      layer: 'Волна 2 · Чаты',
+      tagClass: 'in',
+      budget: 8000,
+      budgetLabel: '~8 000 ₽',
+      days: '4 дня',
+      goal: 'Гипотеза: 25–45 ИП',
+      desc: 'Автомониторинг постов «свободен контейнеровоз МСК/СПб» + публикация горячих заявок с новыми карточками и ссылкой в закрытый канал без АТИ.',
+      xray: {
+        risk: 'В открытых чатах заявки тонут за минуты, а в закрытых админы быстро банят новичков за прямую рекламу.',
+        guard: 'Размещаем рейсы по правилам админов или за платный закреп, плюс ловим живые посты «свободен контейнеровоз» сразу.',
+        stopRule: 'За 14 дней меньше 3 целевых ИП или регулярные баны аккаунтов: платные размещения сворачиваем.'
+      },
+      defaultDecision: 'later'
+    },
+    {
+      id: 'H05',
+      wave: 2,
+      name: 'Белая база: ОКВЭД 49.41 × Федресурс (лизинг контейнеровозов)',
+      layer: 'Волна 2 · B2B-данные',
+      tagClass: 'wa',
+      budget: 18000,
+      budgetLabel: '~18 000 ₽',
+      days: '7 дней',
+      goal: 'Гипотеза: 50–80 ИП',
+      desc: 'Законная замена базам ГАИ: по 164-ФЗ договоры лизинга контейнеровозов публикуются в открытом Федресурсе. Отбираем владельцев свежей техники МСК/СПб, приглашаем в бот, а откликнувшихся подхватывает ответственный логист.',
+      xray: {
+        risk: 'Самый дорогой тест (18 тыс. ₽): в базе часто контакты бухгалтерии, а техника уже занята контрактом.',
+        guard: 'Сначала тестируем малую выборку из 50 свежих ИП и не берём полную выгрузку до первых тёплых ответов.',
+        stopRule: 'Если из первых 50 контактов вышло меньше 2 живых ИП с интересом, канал закрываем сразу.'
+      },
+      defaultDecision: 'later'
+    },
+    {
+      id: 'H10',
+      wave: 2,
+      name: 'ИИ-помощник первичных ответов 24/7 + автопроверка ИНН',
+      layer: 'Волна 2 · ИИ-помощник',
+      tagClass: 'ne',
+      budget: 6000,
+      budgetLabel: '~6 000 ₽ API',
+      days: '10 дней',
+      goal: 'Масштабирование потока',
+      desc: 'Подключается после проверки первых 30 живых откликов (чтобы обучить на реальных вопросах). Отвечает водителям за 10 секунд даже ночью на трассе, собирает ИНН/прицеп и передаёт логисту тёплую карточку.',
+      xray: {
+        risk: 'Водители бросают диалог, если бот «умничает» или путает условия ставки, аванса и простоя.',
+        guard: 'Запускаем только после 30 живых откликов; бот строго собирает ИНН и прицеп, а ставку подтверждает логист.',
+        stopRule: 'Если за 14 дней больше половины ИП уходит до передачи логисту, оставляем простые кнопки без ИИ.'
+      },
+      defaultDecision: 'later'
+    }
+  ];
+
+  const GROWTH_IDEAS = {
+    local_disp: {
+      badge: 'Системная модель 1 · Быстрый вход в порты',
+      title: 'Локальный ветеран-диспетчер в СПб/МО на доле от маржи',
+      shortName: 'Локальный диспетчер СПб/МО на доле',
+      pain: 'В закрытые чаты портов Бронки, ПКТ и Белого Раста чужому экспедитору зайти сложно, а нарабатывать личное доверие 50–150 местных ИП с нуля занимает месяцы. При этом на рынке есть сильные местные диспетчеры со своей телефонной книжкой, которым не хватает прямых грузов, оборотки на авансы и своего ГосЛог.',
+      steps: [
+        'Находим 1–2 опытных местных диспетчеров в СПб или МО со своей базой контейнеровозов и договариваемся на долю от закрытой маржи (без раздувания оклада).',
+        'Даём им прямые заявки Green Truck, быструю оборотку на авансы и наш официальный контур с ГосЛог и ЭТрН.',
+        'Жёсткая защита от увода базы: с 1-го дня 100% договоров, ИНН, предоплат и закрытий идут строго от юрлица Green Truck напрямую перевозчику, без расчётов «через руки» диспетчера.',
+        'Все новые ИНН и контакты сразу ложатся в нашу 1С, так что через 1–2 месяца у компании уже есть собственная история работы с этими ИП.'
+      ],
+      gain: 'Получаешь доступ в закрытые портовые чаты и рабочую базу 50–150 местных ИП за 7–14 дней, не сливая бюджет на холодный поиск и не рискуя потерять собранные контакты.',
+      test: '14-дневный тест на 5–10 реальных заявках МСК/СПб без окладных обязательств. Стоп-правило: если за 2 недели меньше 3 закрытых рейсов с новыми ИП или появляется попытка скрывать контакты и вести расчёты мимо Green Truck, расстаёмся сразу.'
+    },
+    fleet_pools: {
+      badge: 'Системная модель 2 · Парки с НДС и ЭДО',
+      title: 'Прямые договоры с парками 5–20 машин + обмен обратками',
+      shortName: 'Прямые B2B-пулы парков 5–20 машин',
+      pain: 'Работать только с одиночками на 1 машине долго: часто нет НДС, проблемы с ЭДО, а любая поломка срывает подачу. У малых парков МО/ЛО и регионалов на 5–20 тягачей другая боль — порожние обратки и простой техники, когда основной клиент проседает.',
+      steps: [
+        'Собираем список из 25–30 профильных контейнерных парков на 5–20 машин в МО/ЛО и южных регионалов, которые регулярно ходят на север.',
+        'Заходим не с пустым «подпишите рамочный договор», а с 1–2 живыми рейсами или предложением взаимного обмена обратками (их порожние машины на севере ↔ наша южная база и 11 своих машин).',
+        'Закрываем пробный рейс, подписываем 5–8 рамочных договоров с готовым НДС и ЭДО — это сразу 40–80 проверенных машин под рукой.',
+        'Защита от диктата ставок: не отдаём одному парку больше 20–25% объёма направления, чтобы всегда оставался выбор.'
+      ],
+      gain: 'Закрываешь сразу 40–80 машин через 5–8 понятных партнёров с готовым НДС, ЭДО и в разы меньшим риском на предоплате, плюс загружаешь порожние плечи.',
+      test: '30-дневный обзвон 25–30 малых парков МО/ЛО с заходом через конкретный рейс или обмен обраткой. Стоп-правило: если за месяц не подписали хотя бы 2–3 рамочных договора с реальным первым рейсом, сворачиваем холодный B2B и фокусируемся на одиночках ИП.'
+    },
+    lease_shield: {
+      badge: 'Системная модель 3 · Волна 2 · После сверки 1С',
+      title: '«Лизинговый щит» — якорная подписка под дату платежа ИП',
+      shortName: '«Лизинговый щит» под дату лизинга (Волна 2)',
+      pain: 'Для ИП на свежем контейнеровозе самый нервный день месяца — дата списания лизинга (200–350 тыс. ₽). Одна задержка оплаты от случайного экспедитора ломает ему кассу и грозит просрочкой. Ради предсказуемых денег к нужной дате частник готов держать машину под «своего» экспедитора.',
+      steps: [
+        'Строго Волна 2: запускаем только после замера реального потока заявок МСК/СПб из 1С, чтобы не обещать загрузку, которой нет.',
+        'Отбираем 8–12 надёжных ИП, которые уже закрыли с нами 2–3 рейса без срывов, и узнаём их точную дату платежа по лизингу.',
+        'Закрепляем понятный обмен: перевозчик держит для Green Truck приоритет подачи №1, а мы даём ему приоритетную раздачу рейсов и расчёт чётко за 2 дня до его платежа.',
+        'Никаких «окладов за простой»: расчёт идёт только за реально выполненные рейсы по согласованной рыночной ставке.'
+      ],
+      gain: 'Получаешь эффект «своего парка» на 8–12 машин в МСК и СПб с предсказуемой подачей без покупки тягачей, кредитов и расходов на ремонт.',
+      test: 'Пилот на 3–4 проверенных ИП на 30 дней после подтверждения стабильного потока заявок из 1С. Стоп-правило: если машины дают меньше 70% подтверждённых подач по первому звонку или не хватает регулярных рейсов на загрузку, сворачиваем формат без обязательств.'
+    },
+    svetofor: {
+      badge: 'Идея роста 1 · Вирусный инструмент',
+      title: 'Telegram-бот «Светофор терминалов» (Бронка, ПКТ, Белый Раст)',
+      shortName: 'Бот «Светофор терминалов»',
+      pain: 'Главная головная боль контейнеровоза в Москве и Питере: приехать на Бронку, ПКТ или Белый Раст и встрять в очередь на 6–12 часов. Официальных живых сводок по очередям нет, поэтому водители весь день переспрашивают друг у друга в чатах, как сейчас заезд.',
+      steps: [
+        'Делаем бесплатный Telegram-бот с кнопками главных терминалов и тремя цветами: Зелёный (проезд до 1 ч), Жёлтый (2–4 ч), Красный (стоит мёртво 5+ ч).',
+        'Водитель у КПП жмёт 1 кнопку за 3 секунды и сразу видит реальную картину от коллег за последний час.',
+        'Под сводкой бот спокойно показывает 1–2 актуальных прямых рейса Green Truck с авансом и быстрой оплатой.',
+        'Водитель сам пересылает удобный «Светофор» коллегам в закрытые чаты, куда экспедитора с обычной рекламой обычно не пускают.'
+      ],
+      gain: 'Вместо холодной рекламы и оплаты кликов ты даёшь полезный бесплатный инструмент и собираешь в одном месте именно живых контейнеровозов МСК и СПб, которые прямо сейчас стоят на нужных терминалах.',
+      test: 'Запуск стоит почти ноль (1–2 дня на простого бота). Главный риск: пустой бот без первых отметок никому не интересен, поэтому первые 2 недели статус отмечают 11 своих водителей и первые ИП с Авито. Стоп-правило: если за 30 дней в боте меньше 15 отметок в неделю и ноль откликов на рейсы, закрываем без доработок.'
+    },
+    etrn: {
+      badge: 'Идея роста 2 · Боль рынка 2026',
+      title: 'Бесплатная помощь частникам с подключением ЭТрН за 15 минут',
+      shortName: 'Помощь ИП с ЭТрН за 15 мин',
+      pain: 'С сентября 2026 электронная транспортная накладная (ЭТрН) стала обязательной. Крупные компании перешли спокойно, а у одиночек-ИП с 1–2 машинами (многим 45–55 лет) настоящая паника: непонятно, какую подпись оформлять, куда нажимать с телефона и как не получить штраф.',
+      steps: [
+        'В объявлениях на Авито и в чатах добавляем строчку: «Боитесь ЭТрН? Поможем подключиться за 15 минут и проведём первый электронный рейс вместе».',
+        'Даём частнику простую 1-страничную шпаргалку с картинками (куда нажать на телефоне) и короткий созвон по шагам при первом рейсе.',
+        'Закрываем с ним первый рейс по ЭТрН и сразу переводим оплату за 1–3 дня без бумажной волокиты.',
+        'Для перевозчика Green Truck становится «своим» экспедитором, который реально помог разобраться, а не отмахнулся.'
+      ],
+      gain: 'Ты забираешь надёжных опытных частников со своими машинами, которых отсекли холодные цифровые биржи. Такой ИП не бегает за лишней тысячей рублей к незнакомцам и стабильно возит твои рейсы годами.',
+      test: 'Запускаем сразу после настройки собственного ЭТрН (Шаг 4 карты задач): 80% вопросов закрывает короткое видео и памятка, живая помощь только под наш рейс. Стоп-правило: если за 30 дней меньше 3 новых ИП зашли через помощь с ЭТрН, оставляем памятку как бонус без отдельного продвижения.'
+    },
+    dealers: {
+      badge: 'Идея роста 3 · Перехват до биржи',
+      title: 'Партнёрка с дилерами контейнеровозов и лизингом',
+      shortName: 'Партнёрка с дилерами КТК и лизингом',
+      pain: 'Самый тревожный момент у любого нового ИП или малого парка наступает в день, когда он забрал контейнеровоз у дилера или в лизинговой компании. Через 30 дней первый крупный платёж по лизингу (200–350 тыс. ₽), а постоянных клиентов в МСК/СПб ещё нет. Машина не имеет права стоять ни дня.',
+      steps: [
+        'Находим 5–10 менеджеров по продажам у дилеров полуприцепов-контейнеровозов (Тонар, Grunwald, площадки в МО и ЛО) или брокеров грузового лизинга.',
+        'Им самим тяжело продавать технику при дорогих ставках, потому что покупатели боятся не найти работу. Даём менеджеру сильный козырь: карточку-сертификат «Постоянные рейсы МСК/СПб с авансом на топливо от Green Truck».',
+        'Покупатель забирает машину, сканирует QR на сертификате и попадает напрямую в наш бот ещё до регистрации на ATI.SU.',
+        'Менеджеру дилера платим небольшой бонус (например, 3–5 тыс. ₽) строго после первого закрытого рейса приведённого им клиента.'
+      ],
+      gain: 'Ты перехватываешь самых мотивированных владельцев со свежей исправной техникой в первый день их работы, когда у них ещё нет «своих» экспедиторов и нет конкуренции на бирже.',
+      test: 'Бюджет на тест: печать 50 плотных карточек (~2 тыс. ₽) и 10 звонков менеджерам дилеров, брокерам и на грузовые СТО у терминалов. Стоп-правило: если из первых 10 точек за 30 дней пришло меньше 2 живых ИП, канал закрываем.'
+    },
+    team_pod: {
+      kind: 'team',
+      badge: 'Рычаг 1 · Ответ на «проблему мышления»',
+      title: 'Пилотная ячейка: 1–2 выделенных человека под МСК/СПб без ломки всего отдела',
+      shortName: 'Пилотная ячейка (1–2 человека под МСК/СПб)',
+      pain: 'Старая команда помнит времена, когда на юге всё закрывалось легко, и искренне не верит, что из Новороссийска можно ставить машины по Питеру и Москве. Но если резко уволить весь отдел, просядут текущие южные рейсы. А если просто взять новичков в старый бардак без инструментов, через 2 месяца они заразятся тем же скепсисом.',
+      steps: [
+        'Оставляем основной отдел спокойно закрывать юг и не ломаем текущую выручку компании.',
+        'Выделяем 1 самого энергичного логиста внутри (или 1 нового удалённого диспетчера/стажёра без старых привычек) чисто под заявки МСК и СПб.',
+        'Даём ему три готовые опоры: входящий поток проверенных ИП из бота, 1-страничный скрипт первого звонка и временный буст-бонус за нового ИП.',
+        'Как только этот один человек за 2 недели закроет первые 5–10 рейсов МСК/СПб и получит живую премию, миф «это невозможно» рухнет сам, и остальные сами потянутся в эту схему.'
+      ],
+      gain: 'Ты проверяешь гипотезу «свежий взгляд без ограничителей» с нулевым риском для текущего южного бизнеса. Если остальная команда не включится, у тебя уже будет готовый отлаженный конвейер, который легко расширять новичками.',
+      test: 'Запускается за 1–2 дня на 14-дневный тест после подключения входящего потока из Волны 1. Стоп-правило: если при живом потоке из бота за 14 дней меньше 3 закрытых рейсов, меняем исполнителя или скрипт, а не раздуваем штат.'
+    },
+    team_boost: {
+      kind: 'team',
+      badge: 'Рычаг 2 · Убираем перекос усилий',
+      title: 'Временный буст-бонус логисту за первого нового ИП МСК/СПб (на 60 дней)',
+      shortName: 'Временный буст-бонус за нового ИП (60 дней)',
+      pain: 'Сейчас логист действует рационально: закрыть знакомый южный рейс по старой базе занимает 15 минут и даёт гарантированную премию. Возиться с новым незнакомым ИП в Питере или Москве занимает 2–3 часа за ту же самую ставку премии. Пока экономика усилий перекошена, человек всегда выберет лёгкий юг.',
+      steps: [
+        'На 60 дней раскачки вводим простую доплату логисту: ориентир 1 500–2 500 ₽ (точную цифру утверждаешь ты) за каждого нового ИП МСК/СПб, с которым закрыт первый рейс.',
+        'Доплата идёт строго сверх обычной премии логиста и только из маржи реально закрытого нового рейса (никакого риска платить из пустой кассы).',
+        'Новым считается только тот ИП, чьего ИНН не было в закрытых рейсах Green Truck последние 12 месяцев (сверка по снимку из 1С).',
+        'Через 60 дней, когда база местных ИП собрана и рейсы уже идут по накатанной, временный буст спокойно отключается.'
+      ],
+      gain: 'Логист сам начинает охотиться за входящими откликами МСК/СПб и хватать их из бота за 5 минут, а не «вешать в АТИ для галочки». Каждая новая машина окупает разовый бонус уже со 2-го и 3-го повторного рейса.',
+      test: 'Кассовый риск = 0 ₽ (выплата только после закрытия рейса и автоматической сверки ИНН с 1С за 12 мес.). Стоп-правило: если за 30 дней доплата не ускорила разбор откликов из бота, отключаем буст раньше срока.'
+    },
+    team_split: {
+      kind: 'team',
+      badge: 'Рычаг 3 · Разделение ролей',
+      title: 'Система и каналы ищут, логист закрывает тёплый отклик',
+      shortName: 'Разделение ролей: бот ищет, логист закрывает',
+      pain: 'Поиск незнакомых перевозчиков с нуля (холодные отказы, маркетинг, настройка площадок) и ведение рейса (ставки, слоты, документы) это две разные профессии и два разных психотипа. Заставлять оперативного диспетчера быть холодным «охотником» в чужом регионе почти всегда кончается отпиской в ATI.SU.',
+      steps: [
+        'Всю холодную работу (Авито, рефералка водителей, наклейки, ТГ-чаты, отбор объявлений) забирают на себя автоматика и бот.',
+        'Бот сам отсеивает случайных людей, собирает ИНН, город, 20/40 фт и готовность к нашим условиям, и делает 5-минутную проверку ИНН.',
+        'В рабочий чат логисту падает уже «тёплая» карточка: живой проверенный ИП ждёт звонка по конкретному рейсу.',
+        'Задача логиста упрощается до понятного 5-минутного звонка по готовому скрипту и постановки машины.'
+      ],
+      gain: 'Снимается главный психологический ступор команды («где я их возьму?»). Логисты каждый день видят в чате реальные отклики из МСК/СПб и начинают верить в направление без уговоров.',
+      test: 'Запускается автоматически вместе с Волной 1 с таймером 30 минут и резервным перехватом на Антона. Стоп-правило: если за 14 дней больше трети тёплых карточек уходит на перехват Антону, разбираем загрузку отдела до масштабирования.'
+    },
+    team_board: {
+      kind: 'team',
+      badge: 'Рычаг 4 · Анти-анархия',
+      title: 'Открытое табло скорости вместо редких разносов',
+      shortName: 'Открытое табло скорости вместо разносов',
+      pain: 'Кейс Ростова показал главное: машины нашлись за 1 день, как только появился личный контроль. Но ты физически не можешь каждый день вручную «взбадривать» всех. А редкие жёсткие разносы дают эффект на 3 дня, после чего всё возвращается к привычной тишине.',
+      steps: [
+        'По каждой заявке МСК/СПб фиксируются ровно 3 простые цифры: (1) ушла ли в рассылку за 30 мин, (2) за сколько минут взят входящий отклик ИП, (3) причина отказа из 5 понятных кнопок.',
+        'Никакого лишнего микроменеджмента и отчётов руками: бот и сервис рассылки считают эти 3 цифры сами.',
+        'Каждую пятницу в общем рабочем чате выходит короткая сводка на 5 строк: кто закрыл новых ИП, у кого лучшая скорость ответа, где зависли заявки.',
+        'Сильных логистов видно сразу (их можно хвалить и поощрять), а пустые отговорки «машин нет» перестают работать.'
+      ],
+      gain: 'Убирает «анархию» без твоего ежедневного ручного контроля, защищает тех, кто реально зарабатывает деньги компании, и за 14 дней даёт тебе честные факты для любых кадровых решений.',
+      test: 'Стоимость 0 ₽ (строится прямо поверх бота и рассылки), выборочно 2–3 отказа в неделю проверяет Антон. Стоп-правило: если за 14 дней проверка находит фиктивные отказы, переводим входящие отклики на пилотную ячейку.'
+    }
+  };
+
+  function defaultState() {
+    const decisions = {};
+    const notes = {};
+    CHANNELS.forEach(c => { decisions[c.id] = c.defaultDecision; notes[c.id] = ''; });
+    return {
+      decisions,
+      notes,
+      params: {
+        prepay: '20–30% на топливо/М-11',
+        payterm: '1–3 рабочих дня',
+        refbonus: '5 000 ₽ после 1-го рейса',
+        goslog: 'Уточним статус и тариф простоя до запуска'
+      },
+      salary: '',
+      pickedIdeas: [],
+      generalNote: ''
+    };
+  }
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultState();
+      const parsed = JSON.parse(raw);
+      const def = defaultState();
+      return {
+        decisions: Object.assign({}, def.decisions, parsed.decisions || {}),
+        notes: Object.assign({}, def.notes, parsed.notes || {}),
+        params: Object.assign({}, def.params, parsed.params || {}),
+        salary: typeof parsed.salary === 'string' ? parsed.salary : def.salary,
+        pickedIdeas: Array.isArray(parsed.pickedIdeas) ? parsed.pickedIdeas : [],
+        generalNote: parsed.generalNote || ''
+      };
+    } catch { return defaultState(); }
+  }
+
+  let state = loadState();
+  function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} }
+  function formatRub(n) { return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽'; }
+
+  function showToast(text) {
+    const el = document.getElementById('toast');
+    el.textContent = text;
+    el.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+
+  function createChannelCard(ch, num) {
+    const dec = state.decisions[ch.id] || 'later';
+    const card = document.createElement('article');
+    card.className = 'channel-card';
+    card.dataset.id = ch.id;
+    card.dataset.decision = dec;
+
+    card.innerHTML = `
+      <div class="ch-top">
+        <div class="ch-title-wrap">
+          <div class="ch-badges">
+            <span class="pill ${ch.tagClass}">${ch.layer}</span>
+            <span class="pill ne">${ch.id}</span>
+          </div>
+          <h3 class="ch-card-title">${num}. ${ch.name}</h3>
+        </div>
+        <div class="ch-metrics">
+          <div class="ch-m">Бюджет: <b>${ch.budgetLabel}</b></div>
+          <div class="ch-m">Запуск: <b>${ch.days}</b></div>
+          <div class="ch-m">Ориентир: <b>${ch.goal}</b></div>
+        </div>
+      </div>
+      <p class="ch-desc">${ch.desc}</p>
+      ${ch.xray ? `
+      <details class="ch-xray">
+        <summary><span>Рентген риска и стоп-правило</span><span class="xray-chev">▾</span></summary>
+        <div class="ch-xray-body">
+          <div class="ch-xray-row xr-risk"><b>Где может провалиться:</b> ${ch.xray.risk}</div>
+          <div class="ch-xray-row xr-guard"><b>Как страхуемся:</b> ${ch.xray.guard}</div>
+          <div class="ch-xray-row xr-stop"><b>Стоп-правило:</b> ${ch.xray.stopRule}</div>
+        </div>
+      </details>` : ''}
+      <div class="decision-bar">
+        <button type="button" class="dec-btn d-pilot" data-ch="${ch.id}" data-val="pilot" aria-pressed="${dec === 'pilot'}">✓ Берём в пилот</button>
+        <button type="button" class="dec-btn d-later" data-ch="${ch.id}" data-val="later" aria-pressed="${dec === 'later'}">◷ Позже</button>
+        <button type="button" class="dec-btn d-no" data-ch="${ch.id}" data-val="no" aria-pressed="${dec === 'no'}">✕ Не подходит</button>
+        <input type="text" class="ch-note" data-note="${ch.id}" placeholder="Короткий комментарий (по желанию)..." value="${(state.notes[ch.id] || '').replace(/"/g, '&quot;')}">
+      </div>
+    `;
+    return card;
+  }
+
+  function renderChannels() {
+    const w1 = document.getElementById('channelsWave1');
+    const w2 = document.getElementById('channelsWave2');
+    w1.innerHTML = '';
+    w2.innerHTML = '';
+    CHANNELS.forEach((ch, idx) => {
+      const card = createChannelCard(ch, idx + 1);
+      (ch.wave === 1 ? w1 : w2).appendChild(card);
+    });
+  }
+
+  function syncParamsUI() {
+    document.querySelectorAll('.chip-row[data-param]').forEach(row => {
+      const key = row.dataset.param;
+      row.querySelectorAll('.chip').forEach(btn => {
+        btn.setAttribute('aria-pressed', String(btn.dataset.val === state.params[key]));
+      });
+    });
+    document.querySelectorAll('#salaryOptions .tier-btn').forEach(btn => {
+      btn.setAttribute('aria-pressed', String(state.salary !== '' && btn.dataset.salary === state.salary));
+    });
+    const gn = document.getElementById('generalNote');
+    if (gn.value !== state.generalNote) gn.value = state.generalNote;
+    syncIdeasUI();
+  }
+
+  function syncIdeasUI() {
+    document.querySelectorAll('.idea-card').forEach(card => {
+      const id = card.dataset.idea;
+      const item = GROWTH_IDEAS[id];
+      const isPicked = state.pickedIdeas.includes(id);
+      card.classList.toggle('picked', isPicked);
+      const btn = card.querySelector('.idea-more');
+      if (btn) {
+        const baseLabel = (item && item.kind === 'team') ? 'Как внедрить? Подробнее →' : 'В чём суть? Подробнее →';
+        btn.textContent = isPicked ? '✓ Отмечено · Подробнее →' : baseLabel;
+      }
+    });
+  }
+
+  function buildMessage() {
+    const pilot = CHANNELS.filter(c => state.decisions[c.id] === 'pilot');
+    const later = CHANNELS.filter(c => state.decisions[c.id] === 'later');
+    const no = CHANNELS.filter(c => state.decisions[c.id] === 'no');
+    const budget = pilot.reduce((acc, c) => acc + c.budget, 0);
+
+    const lines = [
+      'Валера, посмотрел разбор по МСК/СПб (INI-01). Мои решения:',
+      '',
+      `1) БЕРЁМ В ПИЛОТ (${pilot.length} из ${CHANNELS.length}, ориентир внешнего бюджета ~${formatRub(budget)}):`
+    ];
+    if (pilot.length) {
+      pilot.forEach(c => {
+        const note = (state.notes[c.id] || '').trim();
+        lines.push(`• ${c.id}: ${c.name}` + (note ? ` [${note}]` : ''));
+      });
+    } else {
+      lines.push('• Пока не выбрано');
+    }
+    if (later.length) {
+      lines.push('', `2) ПОЗЖЕ / ВОЛНА 2 (${later.length}):`);
+      later.forEach(c => {
+        const note = (state.notes[c.id] || '').trim();
+        lines.push(`• ${c.id}: ${c.name}` + (note ? ` [${note}]` : ''));
+      });
+    }
+    if (no.length) {
+      lines.push('', `3) НЕ ПОДХОДИТ (${no.length}):`);
+      no.forEach(c => {
+        const note = (state.notes[c.id] || '').trim();
+        lines.push(`• ${c.id}: ${c.name}` + (note ? ` [${note}]` : ''));
+      });
+    }
+
+    lines.push(
+      '',
+      '4) УСЛОВИЯ ДЛЯ ПЕРЕВОЗЧИКОВ:',
+      `• Предоплата новому ИП: ${state.params.prepay}`,
+      `• Срок финального расчёта: ${state.params.payterm}`,
+      `• Бонус своему водителю: ${state.params.refbonus}`,
+      `• ГосЛог / ЭТрН и простой: ${state.params.goslog}`,
+      '',
+      '5) ФОРМАТ ДАЛЬНЕЙШЕЙ РАБОТЫ И ОПЛАТЫ:',
+      `• ${state.salary || 'Пока не отмечено (обсудим на созвоне)'}`
+    );
+
+    if (state.pickedIdeas && state.pickedIdeas.length) {
+      const growthPicks = state.pickedIdeas.filter(id => GROWTH_IDEAS[id] && GROWTH_IDEAS[id].kind !== 'team');
+      const teamPicks = state.pickedIdeas.filter(id => GROWTH_IDEAS[id] && GROWTH_IDEAS[id].kind === 'team');
+      if (growthPicks.length) {
+        lines.push('', 'ДОП. ИДЕИ НА РОСТ (ИНТЕРЕСНО ОБСУДИТЬ):');
+        growthPicks.forEach(id => lines.push(`• ${GROWTH_IDEAS[id].shortName}`));
+      }
+      if (teamPicks.length) {
+        lines.push('', 'РЫЧАГИ МОТИВАЦИИ КОМАНДЫ (ОБСУДИТЬ):');
+        teamPicks.forEach(id => lines.push(`• ${GROWTH_IDEAS[id].shortName}`));
+      }
+    }
+
+    if ((state.generalNote || '').trim()) {
+      lines.push('', '6) КОММЕНТАРИЙ:', state.generalNote.trim());
+    }
+    return { text: lines.join('\n'), pilotCount: pilot.length, budget };
+  }
+
+  function updateSummary() {
+    const { text, pilotCount, budget } = buildMessage();
+    const total = CHANNELS.length;
+    document.getElementById('railBudget').textContent = '~' + formatRub(budget);
+    document.getElementById('railCount').textContent = `В пилоте: ${pilotCount} из ${total} каналов`;
+    document.getElementById('mobBudget').textContent = '~' + formatRub(budget);
+
+    const shortSalary = !state.salary
+      ? 'Не выбран (на созвон)'
+      : state.salary.includes('140 000') && !state.salary.includes('Ступенька')
+        ? '140 000 ₽ + %'
+        : state.salary.includes('Ступенька')
+          ? '120 → 140 тыс. + %'
+          : 'На созвоне';
+
+    document.getElementById('mobCount').textContent = state.salary
+      ? `Пилот: ${pilotCount} из ${total} · ${shortSalary}`
+      : `Пилот: ${pilotCount} из ${total} · формат на шаге 6`;
+
+    document.getElementById('sumPilotCount').textContent = `${pilotCount} из ${total}`;
+    document.getElementById('sumBudget').textContent = '~' + formatRub(budget);
+    document.getElementById('sumSalary').textContent = shortSalary;
+    document.getElementById('msgPreview').textContent = text;
+    document.getElementById('waSendBtn').href = 'https://wa.me/?text=' + encodeURIComponent(text);
+  }
+
+  // Переключатель серий карточек
+  document.querySelectorAll('.seg-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      const target = tab.dataset.tab;
+      document.querySelectorAll('.seg-tab').forEach(t => t.setAttribute('aria-selected', String(t === tab)));
+      document.getElementById('tabBright').classList.toggle('hidden', target !== 'bright');
+      document.getElementById('tabKino').classList.toggle('hidden', target !== 'kino');
+    });
+  });
+
+  // События каналов (оба контейнера)
+  ['channelsWave1', 'channelsWave2'].forEach(cid => {
+    const box = document.getElementById(cid);
+    box.addEventListener('click', (e) => {
+      const btn = e.target.closest('.dec-btn');
+      if (!btn) return;
+      state.decisions[btn.dataset.ch] = btn.dataset.val;
+      const card = btn.closest('.channel-card');
+      card.dataset.decision = btn.dataset.val;
+      card.querySelectorAll('.dec-btn').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      saveState();
+      updateSummary();
+    });
+    box.addEventListener('input', (e) => {
+      const inp = e.target.closest('.ch-note');
+      if (!inp) return;
+      state.notes[inp.dataset.note] = inp.value;
+      saveState();
+      updateSummary();
+    });
+  });
+
+  // Параметры условий
+  document.querySelectorAll('.chip-row[data-param]').forEach(row => {
+    row.addEventListener('click', (e) => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      state.params[row.dataset.param] = btn.dataset.val;
+      row.querySelectorAll('.chip').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      saveState();
+      updateSummary();
+    });
+  });
+
+  // Формат оплаты (повторный клик снимает выбор)
+  document.getElementById('salaryOptions').addEventListener('click', (e) => {
+    const btn = e.target.closest('.tier-btn');
+    if (!btn) return;
+    state.salary = (state.salary === btn.dataset.salary) ? '' : btn.dataset.salary;
+    document.querySelectorAll('#salaryOptions .tier-btn').forEach(b => {
+      b.setAttribute('aria-pressed', String(state.salary !== '' && b.dataset.salary === state.salary));
+    });
+    saveState();
+    updateSummary();
+  });
+
+  document.getElementById('generalNote').addEventListener('input', (e) => {
+    state.generalNote = e.target.value;
+    saveState();
+    updateSummary();
+  });
+
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    state = defaultState();
+    saveState();
+    renderChannels();
+    syncParamsUI();
+    updateSummary();
+    showToast('Возвращён базовый набор Волны 1');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', async () => {
+    const { text } = buildMessage();
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast('Текст решений скопирован — вставь в WhatsApp');
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      showToast('Текст решений скопирован');
+    }
+  });
+
+  // Модальное окно подробного разбора идей роста и рычагов команды
+  const ideaModal = document.getElementById('ideaModal');
+  const ideaBadge = document.getElementById('ideaModalBadge');
+  const ideaTitle = document.getElementById('ideaModalTitle');
+  const ideaSec1K = document.getElementById('ideaSec1K');
+  const ideaSec2K = document.getElementById('ideaSec2K');
+  const ideaSec3K = document.getElementById('ideaSec3K');
+  const ideaSec4K = document.getElementById('ideaSec4K');
+  const ideaPain = document.getElementById('ideaPain');
+  const ideaSteps = document.getElementById('ideaSteps');
+  const ideaGain = document.getElementById('ideaGain');
+  const ideaTest = document.getElementById('ideaTest');
+  const ideaTogglePick = document.getElementById('ideaTogglePick');
+  let activeIdeaId = null;
+
+  function updateIdeaPickBtn() {
+    if (!activeIdeaId) return;
+    const isPicked = state.pickedIdeas.includes(activeIdeaId);
+    ideaTogglePick.textContent = isPicked
+      ? '✓ Добавлено к отправке в WhatsApp (убрать)'
+      : 'Отметить «Интересно обсудить»';
+  }
+
+  function openIdeaModal(id) {
+    const item = GROWTH_IDEAS[id];
+    if (!item) return;
+    activeIdeaId = id;
+    const isTeam = item.kind === 'team';
+    ideaSec1K.textContent = isTeam ? 'Почему сейчас не работает' : 'В чём боль перевозчика';
+    ideaSec2K.textContent = isTeam ? 'Как внедрить по шагам' : 'Как это работает по шагам';
+    ideaSec3K.textContent = 'Что это даёт Green Truck';
+    ideaSec4K.textContent = isTeam ? 'Как проверить без риска и в чём защита' : 'Как проверить малым шагом и какой риск';
+    ideaBadge.textContent = item.badge;
+    ideaTitle.textContent = item.title;
+    ideaPain.textContent = item.pain;
+    ideaSteps.innerHTML = item.steps.map(s => `<li>${s}</li>`).join('');
+    ideaGain.textContent = item.gain;
+    ideaTest.textContent = item.test;
+    updateIdeaPickBtn();
+    ideaModal.classList.add('open');
+  }
+
+  function closeIdeaModal() {
+    ideaModal.classList.remove('open');
+    activeIdeaId = null;
+  }
+
+  // Переключатель вкладок идей роста (Системные модели / Инструменты)
+  document.querySelectorAll('#ideaTabs .idea-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      const target = tab.dataset.ideaTab;
+      document.querySelectorAll('#ideaTabs .idea-tab').forEach(t => t.setAttribute('aria-selected', String(t === tab)));
+      document.getElementById('ideaPaneModels').classList.toggle('hidden', target !== 'models');
+      document.getElementById('ideaPaneTools').classList.toggle('hidden', target !== 'tools');
+    });
+  });
+
+  ['growthIdeasGrid', 'teamLeversGrid'].forEach(gid => {
+    const el = document.getElementById(gid);
+    if (!el) return;
+    el.addEventListener('click', (e) => {
+      const card = e.target.closest('.idea-card');
+      if (!card) return;
+      openIdeaModal(card.dataset.idea);
+    });
+  });
+
+  ideaTogglePick.addEventListener('click', () => {
+    if (!activeIdeaId) return;
+    const idx = state.pickedIdeas.indexOf(activeIdeaId);
+    if (idx === -1) {
+      state.pickedIdeas.push(activeIdeaId);
+      showToast('Идея добавлена в список для WhatsApp');
+    } else {
+      state.pickedIdeas.splice(idx, 1);
+      showToast('Идея убрана из списка');
+    }
+    saveState();
+    syncIdeasUI();
+    updateIdeaPickBtn();
+    updateSummary();
+  });
+
+  document.getElementById('ideaClose').addEventListener('click', closeIdeaModal);
+  document.getElementById('ideaDoneBtn').addEventListener('click', closeIdeaModal);
+  ideaModal.addEventListener('click', (e) => { if (e.target === ideaModal) closeIdeaModal(); });
+
+  // Lightbox
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.preview-thumb');
+    if (!btn) return;
+    lbImg.src = btn.dataset.full;
+    lbImg.alt = btn.dataset.cap;
+    lbCap.textContent = btn.dataset.cap;
+    lb.classList.add('open');
+  });
+  function closeLb() { lb.classList.remove('open'); }
+  document.getElementById('lbClose').addEventListener('click', closeLb);
+  lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { closeLb(); closeIdeaModal(); }
+  });
+
+  // Тема (Светлая по умолчанию, переключение на Тёмную)
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeToggle');
+  const themeIcon = document.getElementById('themeIcon');
+  const themeLabel = document.getElementById('themeLabel');
+
+  function applyTheme(mode) {
+    root.setAttribute('data-theme', mode);
+    themeIcon.textContent = mode === 'dark' ? '☀️' : '🌙';
+    themeLabel.textContent = mode === 'dark' ? 'Светлая' : 'Тёмная';
+    try { localStorage.setItem('gt_ini01_theme_v3', mode); } catch {}
+  }
+  const savedTheme = (() => { try { return localStorage.getItem('gt_ini01_theme_v3'); } catch { return null; } })();
+  applyTheme(savedTheme || 'light');
+  themeBtn.addEventListener('click', () => {
+    applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+
+  // Активный пункт навигации
+  const tocLinks = Array.from(document.querySelectorAll('nav.toc a'));
+  const sections = tocLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const navIo = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+        }
+      });
+    }, { rootMargin: '-18% 0px -68% 0px' });
+    sections.forEach(s => navIo.observe(s));
+  }
+
+  renderChannels();
+  syncParamsUI();
+  updateSummary();
+})();
+</script>
+</body>
+</html>

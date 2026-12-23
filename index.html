@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru" data-theme="dark">
+<html lang="ru" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -1660,7 +1660,7 @@ html.still {scroll-behavior:auto}
       <a href="#market">Итоги 2026 в 1С</a><a href="#offer">Условия</a><a href="#pilot">Пилот</a><a href="#kontrol">Команда</a><a href="#masshtab">Карта задач</a><a href="#format">Формат и оплата</a><a href="#itog">Итог</a>
     </nav>
     <div class="tools">
-      <button class="icon" id="themeToggle" aria-label="Включить светлую тему">
+      <button class="icon" id="themeToggle" aria-label="Включить темную тему">
         <svg viewBox="0 0 24 24" width="21" height="21"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g><path class="moon" d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg>
       </button>
       <button id="burger" class="icon" aria-expanded="false" aria-controls="menu" aria-label="Меню разделов"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M2 8h20M2 16h20"/></svg></button>
@@ -3668,9 +3668,9 @@ html.still {scroll-behavior:auto}
   function applyTheme(mode) {
     root.dataset.theme = mode;
     theme.setAttribute('aria-label', mode === 'dark' ? 'Включить светлую тему' : 'Включить темную тему');
-    try { localStorage.setItem('gt_brief_price_theme', mode); } catch {}
+    try { localStorage.setItem('gt_brief_price_theme_v2', mode); } catch {}
   }
-  try { if (localStorage.getItem('gt_brief_price_theme') === 'light') applyTheme('light'); } catch {}
+  try { if (localStorage.getItem('gt_brief_price_theme_v2') === 'dark') applyTheme('dark'); } catch {}
   theme.onclick = () => applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
   toggle.onclick = () => {
     const stopped = root.classList.toggle('still');

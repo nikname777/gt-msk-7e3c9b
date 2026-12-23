@@ -1342,69 +1342,99 @@ textarea.general-note {font-size:16px}
 .privacy-note {margin-top:12px;font:500 12.5px/1.45 var(--mono);color:var(--ink-3)}
 .offer-split {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 18px}
 
-/* Итоги 2026 (Wrapped Story Deck) */
+/* Итоги 2026 (Wrapped Story Deck — выделенная акцентная витрина на широкую полосу) */
 .wrapped-deck {
-  margin-top:34px;
-  background:linear-gradient(155deg,var(--surface-2),var(--surface) 62%);
-  border:1px solid var(--accent-border);
-  border-radius:22px;
-  padding:clamp(20px,2.5vw,34px);
-  box-shadow:var(--shadow-md);
+  margin:36px 0 44px;
+  width:min(94vw,1360px);
   position:relative;
+  left:50%;
+  transform:translateX(-50%);
+  background:linear-gradient(145deg,#08141c 0%,#0d222c 55%,#0b2b23 100%);
+  color:#f2f6f8;
+  border:2px solid #22c58b73;
+  border-radius:26px;
+  padding:clamp(22px,2.8vw,38px);
+  box-shadow:0 24px 56px rgba(5,14,20,.26),inset 0 1px 0 rgba(74,222,159,.22);
   overflow:hidden;
 }
-.wd-top {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
-.wd-brand {display:flex;align-items:center;gap:10px;font:700 12.5px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)}
-.wd-dot {width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
-.wd-controls {display:flex;align-items:center;gap:8px}
-.wd-count {font:700 13px/1 var(--mono);color:var(--ink-2);padding:0 6px;font-variant-numeric:tabular-nums}
-.wd-nav-btn {
-  min-height:38px;padding:7px 14px;border-radius:99px;border:1px solid var(--line-strong);
-  background:var(--surface);color:var(--ink);font:600 13px/1 var(--font);cursor:pointer;
-  transition:border-color .16s,background .16s,color .16s;
+html[data-theme=dark] .wrapped-deck {
+  background:linear-gradient(145deg,#0e1e28 0%,#102925 100%);
+  box-shadow:0 26px 60px rgba(0,0,0,.52),inset 0 1px 0 rgba(74,222,159,.25);
 }
-.wd-nav-btn:hover {border-color:var(--accent);color:var(--accent-ink);background:var(--accent-soft)}
+.wd-showcase-head {
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid rgba(255,255,255,.13);
+}
+.wd-controls {display:flex;align-items:center;gap:8px;flex-shrink:0}
+.wd-eyebrow {
+  display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:99px;
+  background:rgba(34,197,139,.16);border:1px solid rgba(74,222,159,.42);
+  color:#5ef0b8;font:700 12px/1.25 var(--mono);letter-spacing:.05em;text-transform:uppercase;margin-bottom:8px;
+}
+.wd-main-heading {
+  font:750 clamp(22px,2.25vw,32px)/1.15 var(--display);letter-spacing:-.03em;color:#ffffff;margin:0;max-width:32em;
+}
+.wd-top {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.wd-brand {display:flex;align-items:center;gap:10px;font:600 13px/1.3 var(--font);color:#bfd0da}
+.wd-dot {width:8px;height:8px;border-radius:50%;background:#22c58b;box-shadow:0 0 0 4px rgba(34,197,139,.22)}
+.wd-controls {display:flex;align-items:center;gap:8px;flex-shrink:0}
+.wd-count {font:700 13.5px/1 var(--mono);color:#d7e3ea;padding:0 6px;font-variant-numeric:tabular-nums}
+.wd-nav-btn {
+  min-height:40px;padding:8px 15px;border-radius:99px;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.07);color:#f2f6f8;font:600 13.5px/1 var(--font);cursor:pointer;
+  transition:border-color .16s,background .16s,color .16s,transform .16s;
+}
+.wd-nav-btn:hover {border-color:#3dd69f;color:#5ef0b8;background:rgba(34,197,139,.16)}
+.wd-nav-btn.wd-next-primary {
+  background:#22c58b;border-color:#22c58b;color:#041f15;font-weight:700;padding:8px 18px;
+}
+.wd-nav-btn.wd-next-primary:hover {background:#3dd69f;border-color:#3dd69f;color:#041f15}
 .wd-bars {display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:14px}
 .wd-bar {
-  height:5px;border-radius:99px;border:0;padding:0;background:var(--line-strong);cursor:pointer;
+  height:6px;border-radius:99px;border:0;padding:0;background:rgba(255,255,255,.18);cursor:pointer;
   position:relative;overflow:hidden;transition:background .2s,transform .16s;
 }
 .wd-bar:hover {transform:scaleY(1.35)}
-.wd-bar.done {background:var(--accent-border)}
-.wd-bar.active {background:var(--accent)}
+.wd-bar.done {background:rgba(52,211,153,.48)}
+.wd-bar.active {background:#22c58b}
 .wd-pills {display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
 .wd-pill {
-  min-height:34px;padding:5px 11px;border-radius:99px;border:1px solid var(--line);
-  background:var(--surface);color:var(--ink-2);font:600 12.5px/1.2 var(--font);cursor:pointer;
+  min-height:36px;padding:6px 12px;border-radius:99px;border:1px solid rgba(255,255,255,.16);
+  background:rgba(255,255,255,.06);color:#c7d4dd;font:600 12.5px/1.2 var(--font);cursor:pointer;
   transition:border-color .15s,background .15s,color .15s;
 }
-.wd-pill:hover {border-color:var(--accent-border);color:var(--ink)}
-.wd-pill[aria-selected="true"] {background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.wd-pill:hover {border-color:rgba(74,222,159,.55);color:#ffffff}
+.wd-pill[aria-selected="true"] {background:#22c58b;border-color:#22c58b;color:#041f15;font-weight:700}
 .wd-stage {display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(18px,2.4vw,32px);align-items:stretch}
 .wd-left {display:flex;flex-direction:column;justify-content:space-between;gap:14px}
-.wd-kicker {font:600 12px/1.35 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:6px}
-.wd-title {font:750 clamp(22px,2.2vw,32px)/1.16 var(--display);letter-spacing:-.03em;color:var(--ink);margin:0 0 10px;text-wrap:balance}
-.wd-text {font-size:16px;line-height:1.58;color:var(--ink-2);margin:0}
+.wd-kicker {font:700 12px/1.35 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:#4ade9f;margin-bottom:6px}
+.wd-title {font:750 clamp(22px,2.2vw,32px)/1.16 var(--display);letter-spacing:-.03em;color:#ffffff;margin:0 0 10px;text-wrap:balance}
+.wd-text {font-size:16px;line-height:1.58;color:#cdd8e0;margin:0}
 .wd-takeaway {
-  padding:13px 16px;border-radius:13px;background:var(--accent-soft);border:1px solid var(--accent-border);
-  font-size:14.5px;line-height:1.5;color:var(--ink);
+  padding:14px 17px;border-radius:14px;background:rgba(34,197,139,.13);border:1px solid rgba(74,222,159,.38);
+  font-size:14.5px;line-height:1.52;color:#f2f6f8;
 }
-.wd-takeaway b {color:var(--accent-ink)}
+.wd-takeaway b {color:#5ef0b8}
 .wd-right {
-  background:var(--canvas);border:1px solid var(--line-strong);border-radius:18px;
+  background:rgba(6,13,18,.68);border:1px solid rgba(255,255,255,.16);border-radius:18px;
   padding:20px 22px;display:flex;flex-direction:column;justify-content:center;gap:14px;
 }
-.wd-bignum {font:800 clamp(32px,3.1vw,48px)/1.05 var(--display);letter-spacing:-.04em;color:var(--accent-ink);font-variant-numeric:tabular-nums}
-.wd-bigsub {font:600 13.5px/1.4 var(--font);color:var(--ink-2);margin-top:-6px}
+.wd-bignum {font:800 clamp(32px,3.1vw,48px)/1.05 var(--display);letter-spacing:-.04em;color:#4ade9f;font-variant-numeric:tabular-nums}
+.wd-bigsub {font:600 13.5px/1.4 var(--font);color:#c2d0d9;margin-top:-6px}
 .wd-cmp {display:flex;flex-direction:column;gap:11px;margin-top:4px}
 .wd-cmp-row {display:flex;flex-direction:column;gap:5px}
-.wd-cmp-lbl {display:flex;justify-content:space-between;gap:8px;font:600 13px/1.3 var(--font);color:var(--ink-2)}
-.wd-cmp-lbl b {font-family:var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}
-.wd-track {height:10px;border-radius:99px;background:var(--surface-2);overflow:hidden}
-.wd-fill {height:100%;border-radius:99px;background:var(--accent);transition:width .38s var(--ease)}
-.wd-fill.muted {background:var(--ink-3);opacity:.55}
-.wd-fill.warn {background:var(--warn)}
-.wd-fill.bad {background:var(--bad)}
+.wd-cmp-lbl {display:flex;justify-content:space-between;gap:8px;font:600 13px/1.3 var(--font);color:#c7d4dd}
+.wd-cmp-lbl b {font-family:var(--mono);color:#ffffff;font-variant-numeric:tabular-nums}
+.wd-track {height:10px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
+.wd-fill {height:100%;border-radius:99px;background:#22c58b;transition:width .38s var(--ease)}
+.wd-fill.muted {background:#8fa1b0;opacity:.6}
+.wd-fill.warn {background:#f0b44c}
+.wd-fill.bad {background:#e05263}
+.wd-bottom-bar {
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
+  margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.13);
+}
+.wd-hint {font-size:13.5px;color:#b8c7d1}
 
 /* Интерактивный разбор коридоров и стенды решений (Master-Detail без попапов) */
 .explorer-head {display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin:38px 0 14px}
@@ -1428,10 +1458,10 @@ textarea.general-note {font-size:16px}
   background:var(--accent-soft);border-color:var(--accent);
 }
 .wb-item-main {min-width:0;flex:1}
-.wb-item-k {display:block;font:600 11.5px/1.25 var(--mono);color:var(--ink-3);margin-bottom:3px}
+.wb-item-k {display:flex;align-items:center;gap:6px;font:600 11.5px/1.25 var(--mono);color:var(--ink-3);margin-bottom:4px}
 .wb-item[aria-selected="true"] .wb-item-k {color:var(--accent-ink)}
 .wb-item-t {display:block;font:700 14.5px/1.3 var(--display);color:var(--ink)}
-.wb-dot {width:9px;height:9px;border-radius:50%;flex-shrink:0}
+.wb-dot {width:8px;height:8px;border-radius:50%;flex-shrink:0;display:inline-block}
 .wb-dot.ok {background:var(--ok)}
 .wb-dot.wa {background:var(--warn)}
 .wb-dot.no {background:var(--bad)}
@@ -1494,10 +1524,29 @@ textarea.general-note {font-size:16px}
   .xray-3,.roi-strip,.offer-split,.dept-grid,.wb-cards-2{grid-template-columns:1fr}
   .wd-stage,.workbench{grid-template-columns:minmax(0,1fr)}
 }
+.wb-mob-bar {
+  display:none;align-items:center;justify-content:space-between;gap:10px;
+  margin:10px 0 6px;padding:8px 12px;border-radius:12px;
+  background:var(--surface-2);border:1px solid var(--line);font-size:13px;color:var(--ink-2);
+}
+.wb-mob-bar b {font-family:var(--mono);color:var(--accent-ink)}
+.wb-mob-btns {display:flex;align-items:center;gap:6px;flex-shrink:0}
+.wb-mob-btn {
+  min-height:34px;padding:5px 12px;border-radius:99px;border:1px solid var(--line-strong);
+  background:var(--surface);color:var(--ink);font:600 12.5px/1 var(--font);cursor:pointer;white-space:nowrap;
+}
+.wb-mob-btn:hover {border-color:var(--accent);color:var(--accent-ink)}
 @media(max-width:740px){
-  .wb-list {flex-direction:row;overflow-x:auto;padding:8px;gap:8px;scrollbar-width:none}
+  .wrapped-deck {width:100%;left:0;transform:none;border-radius:20px;padding:18px 16px}
+  .wd-showcase-head {flex-wrap:wrap;align-items:flex-start}
+  .wd-bottom-bar .wd-nav-btn.wd-next-primary {width:100%;justify-content:center}
+  .wb-mob-bar {display:flex}
+  .wb-list {
+    flex-direction:row;align-items:stretch;overflow-x:auto;padding:8px;gap:8px;
+    scrollbar-width:none;scroll-snap-type:x proximity;
+  }
   .wb-list::-webkit-scrollbar {display:none}
-  .wb-item {flex:0 0 235px;padding:10px 12px}
+  .wb-item {flex:0 0 272px;padding:10px 13px;align-items:center;scroll-snap-align:start}
   .wb-kpis {grid-template-columns:1fr}
   .wd-pills {flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
   .wd-pills::-webkit-scrollbar {display:none}
@@ -1707,30 +1756,37 @@ html.still {scroll-behavior:auto}
       <div class="sec-head">
         <div class="sec-tag">Итоги 2026 года в твоей 1С · январь — 19 декабря</div>
         <h2>Заказы уже ушли в Питер и Москву, а записная книжка водителей осталась южной</h2>
-        <p class="sec-lead">Саша, чтобы не гадать на ощущениях, я выгрузил все 4&nbsp;779 проведённых поездок из 1С с января по 19 декабря (4&nbsp;085 за январь–сентябрь и 694 за октябрь–декабрь, суммы без НДС) и сверил их с тем, что происходит в портах и на трассах России в декабре. Собрал главные открытия в короткие карточки — полистай, там вся реальная картина твоего года.</p>
+        <p class="sec-lead">Чтобы не гадать на ощущениях, я выгрузил все 4&nbsp;779 проведённых поездок из 1С с января по 19 декабря (4&nbsp;085 за январь–сентябрь и 694 за октябрь–декабрь, суммы без НДС) и сверил их с тем, что происходит в портах и на трассах России в декабре.</p>
       </div>
-      <div class="priority"><strong>Сначала сдаём Консоль — это закон.</strong> Ничего из этого плана не сдвинет сдачу Консоли ни на день. Я подготовил весь расклад заранее, чтобы сразу после её приёмки мы не теряли время и запустили поиск машин на Севере по готовым рельсам.</div>
+      <div class="priority"><strong>Первым делом добиваю Консоль — это главный приоритет.</strong> Планирую закрыть её до конца этого года, крайний срок — на новогодних праздниках, чтобы к началу рабочих дней января Консоль уже точно была сдана. А этот разбор я подготовил заранее, чтобы сразу после приёмки мы без раскачки включили поиск машин на Севере по готовым рельсам.</div>
 
       <!-- ИНТЕРАКТИВНЫЙ СЛАЙДЕР «ИТОГИ 2026 ГОДА В ТВОЕЙ 1С» -->
       <div class="wrapped-deck" id="wrappedDeck" tabindex="0" aria-label="Итоги 2026 года Green Truck по данным 1С">
-        <div class="wd-top">
-          <div class="wd-brand"><span class="wd-dot"></span><span>Green Truck · Итоги 2026 в цифрах 1С</span></div>
+        <div class="wd-showcase-head">
+          <div>
+            <div class="wd-eyebrow"><span class="wd-dot"></span><span>Green Truck · Итоги 2026 года в цифрах 1С</span></div>
+            <h3 class="wd-main-heading">7 главных открытий из твоей базы — пролистай все карточки по порядку</h3>
+          </div>
           <div class="wd-controls">
             <button type="button" class="wd-nav-btn" id="wdPrev" aria-label="Предыдущий факт">← Назад</button>
             <span class="wd-count" id="wdCount">1 / 7</span>
-            <button type="button" class="wd-nav-btn" id="wdNext" aria-label="Следующий факт">Дальше →</button>
+            <button type="button" class="wd-nav-btn wd-next-primary" id="wdNext" aria-label="Следующий факт">Дальше →</button>
           </div>
         </div>
         <div class="wd-bars" id="wdBars" role="tablist" aria-label="Полоса прогресса итогов года"></div>
         <div class="wd-pills" id="wdPills" role="tablist" aria-label="Темы итогов года"></div>
         <div class="wd-stage" id="wdStage" aria-live="polite"></div>
+        <div class="wd-bottom-bar">
+          <span class="wd-hint">Листай кнопкой, стрелками клавиатуры или свайпом вбок на телефоне</span>
+          <button type="button" class="wd-nav-btn wd-next-primary" id="wdNextBottom">Дальше: 2. Сжатие водителей ×9 →</button>
+        </div>
       </div>
 
       <!-- ИНТЕРАКТИВНЫЙ РАЗБОР 8 НАПРАВЛЕНИЙ (СПИСОК СЛЕВА -> ДЕТАЛИЗАЦИЯ СПРАВА + ТАБЛИЦА) -->
       <div class="explorer-head">
         <div>
           <h3 class="subhead">Что реально зарабатывает каждое направление</h3>
-          <p class="sec-lead" style="margin-bottom:0">Нажимай на любое направление слева — справа сразу виден чек клиента, сколько отдаём водителю и что остаётся компании. <em>Нюанс по твоим 11 фурам:</em> в этой 1С на них ставится внутренний тариф вашего же автопарка (в среднем 88% от счёта клиента, а в четверти поездок — все 100%), поэтому чистый заработок ниже посчитан честно по чужим (наёмным) машинам.</p>
+          <p class="sec-lead" style="margin-bottom:0">Выбирай любое направление в списке — сразу виден чек клиента, сколько отдаём водителю и что остаётся компании. <em>Нюанс по твоим 11 фурам:</em> в этой 1С на них ставится внутренний тариф вашего же автопарка (в среднем 88% от счёта клиента, а в четверти поездок — все 100%), поэтому чистый заработок ниже посчитан честно по чужим (наёмным) машинам.</p>
         </div>
         <div class="seg-tabs" id="corridorViewTabs" role="tablist" aria-label="Вид направлений">
           <button type="button" class="seg-tab" role="tab" data-cview="split" aria-selected="true">Разбор по одному</button>
@@ -1738,6 +1794,13 @@ html.still {scroll-behavior:auto}
         </div>
       </div>
 
+      <div class="wb-mob-bar" id="corridorMobBar">
+        <span>Направление <b id="corridorStepLbl">1 из 8</b> · листай список вправо</span>
+        <div class="wb-mob-btns">
+          <button type="button" class="wb-mob-btn" id="corridorPrev" aria-label="Предыдущее направление">←</button>
+          <button type="button" class="wb-mob-btn" id="corridorNext">Дальше →</button>
+        </div>
+      </div>
       <div class="workbench" id="corridorWorkbench">
         <div class="wb-list" id="corridorList" role="tablist" aria-label="Список направлений"></div>
         <div class="wb-detail" id="corridorDetail" aria-live="polite"></div>
@@ -3209,16 +3272,30 @@ html.still {scroll-behavior:auto}
   let activeGrowthId = GROWTH_KEYS[0];
   let activeTeamId = TEAM_KEYS[0];
 
-  function renderWrapped() {
+  function renderWrapped(userTriggered) {
     const s = WRAPPED_SLIDES[activeWrappedIdx];
+    const nextIdx = (activeWrappedIdx + 1) % WRAPPED_SLIDES.length;
     document.getElementById('wdCount').textContent = `${activeWrappedIdx + 1} / ${WRAPPED_SLIDES.length}`;
+    const nextBottom = document.getElementById('wdNextBottom');
+    if (nextBottom) {
+      nextBottom.textContent = activeWrappedIdx < WRAPPED_SLIDES.length - 1
+        ? `Дальше: ${WRAPPED_SLIDES[nextIdx].pill} →`
+        : `В начало: ${WRAPPED_SLIDES[0].pill} ↺`;
+    }
     document.getElementById('wdBars').innerHTML = WRAPPED_SLIDES.map((item, i) => `
       <button type="button" class="wd-bar ${i < activeWrappedIdx ? 'done' : ''} ${i === activeWrappedIdx ? 'active' : ''}"
         role="tab" aria-selected="${i === activeWrappedIdx}" aria-label="${item.pill}" data-widx="${i}"></button>
     `).join('');
-    document.getElementById('wdPills').innerHTML = WRAPPED_SLIDES.map((item, i) => `
+    const pillsEl = document.getElementById('wdPills');
+    pillsEl.innerHTML = WRAPPED_SLIDES.map((item, i) => `
       <button type="button" class="wd-pill" role="tab" aria-selected="${i === activeWrappedIdx}" data-widx="${i}">${item.pill}</button>
     `).join('');
+    if (userTriggered) {
+      const activePill = pillsEl.querySelector('[aria-selected="true"]');
+      if (activePill && pillsEl.scrollWidth > pillsEl.clientWidth) {
+        pillsEl.scrollTo({ left: Math.max(0, activePill.offsetLeft - pillsEl.offsetLeft - 16), behavior: 'smooth' });
+      }
+    }
     document.getElementById('wdStage').innerHTML = `
       <div class="wd-left">
         <div>
@@ -3243,23 +3320,37 @@ html.still {scroll-behavior:auto}
     `;
   }
 
-  function renderCorridors() {
+  function renderCorridors(userTriggered) {
     const listEl = document.getElementById('corridorList');
     const detailEl = document.getElementById('corridorDetail');
-    const cur = CORRIDORS.find(c => c.id === activeCorridorId) || CORRIDORS[0];
+    const curIdx = Math.max(0, CORRIDORS.findIndex(c => c.id === activeCorridorId));
+    const cur = CORRIDORS[curIdx];
     const total = cur.ownTrips + cur.hiredTrips;
     const ownPct = total ? Math.round((cur.ownTrips / total) * 100) : 0;
     const hiredPct = total ? 100 - ownPct : 0;
 
-    listEl.innerHTML = CORRIDORS.map(c => `
-      <button type="button" class="wb-item" role="tab" aria-selected="${c.id === cur.id}" data-cid="${c.id}">
-        <span class="wb-dot ${c.dot}" aria-hidden="true"></span>
-        <span class="wb-item-main">
-          <span class="wb-item-t">${c.name}</span>
-        </span>
-        <span class="wb-badge">${c.mini}</span>
-      </button>
-    `).join('');
+    const stepLbl = document.getElementById('corridorStepLbl');
+    if (stepLbl) stepLbl.textContent = `${curIdx + 1} из ${CORRIDORS.length}`;
+
+    listEl.innerHTML = CORRIDORS.map((c, i) => {
+      const active = c.id === cur.id;
+      return `
+        <button type="button" class="wb-item" role="tab" aria-selected="${active}" data-cid="${c.id}">
+          <span class="wb-item-main">
+            <span class="wb-item-k"><i class="wb-dot ${c.dot}" aria-hidden="true"></i>0${i + 1} · ${c.mini}</span>
+            <span class="wb-item-t">${c.name}</span>
+          </span>
+          <span class="wb-badge ${active ? 'picked' : ''}">${active ? '✓ Открыто' : 'Открыть'}</span>
+        </button>
+      `;
+    }).join('');
+
+    if (userTriggered && listEl.scrollWidth > listEl.clientWidth) {
+      const activeBtn = listEl.querySelector('[aria-selected="true"]');
+      if (activeBtn) {
+        listEl.scrollTo({ left: Math.max(0, activeBtn.offsetLeft - listEl.offsetLeft - 14), behavior: 'smooth' });
+      }
+    }
 
     detailEl.innerHTML = `
       <div class="wb-d-head">
@@ -3550,15 +3641,16 @@ html.still {scroll-behavior:auto}
   const wrappedDeck = document.getElementById('wrappedDeck');
   function stepWrapped(delta) {
     activeWrappedIdx = (activeWrappedIdx + delta + WRAPPED_SLIDES.length) % WRAPPED_SLIDES.length;
-    renderWrapped();
+    renderWrapped(true);
   }
   document.getElementById('wdPrev').addEventListener('click', () => stepWrapped(-1));
   document.getElementById('wdNext').addEventListener('click', () => stepWrapped(1));
+  document.getElementById('wdNextBottom').addEventListener('click', () => stepWrapped(1));
   wrappedDeck.addEventListener('click', (e) => {
     const btn = e.target.closest('[data-widx]');
     if (!btn) return;
     activeWrappedIdx = Number(btn.dataset.widx);
-    renderWrapped();
+    renderWrapped(true);
   });
   wrappedDeck.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowRight') { e.preventDefault(); stepWrapped(1); }
@@ -3572,17 +3664,25 @@ html.still {scroll-behavior:auto}
   }, {passive: true});
 
   // Интерактивный разбор 8 направлений + переключатель в таблицу
+  function stepCorridor(delta) {
+    const idx = Math.max(0, CORRIDORS.findIndex(c => c.id === activeCorridorId));
+    activeCorridorId = CORRIDORS[(idx + delta + CORRIDORS.length) % CORRIDORS.length].id;
+    renderCorridors(true);
+  }
+  document.getElementById('corridorPrev').addEventListener('click', () => stepCorridor(-1));
+  document.getElementById('corridorNext').addEventListener('click', () => stepCorridor(1));
   document.getElementById('corridorList').addEventListener('click', (e) => {
     const btn = e.target.closest('[data-cid]');
     if (!btn) return;
     activeCorridorId = btn.dataset.cid;
-    renderCorridors();
+    renderCorridors(true);
   });
   document.querySelectorAll('#corridorViewTabs .seg-tab').forEach(tab => {
     tab.addEventListener('click', () => {
       const mode = tab.dataset.cview;
       document.querySelectorAll('#corridorViewTabs .seg-tab').forEach(t => t.setAttribute('aria-selected', String(t === tab)));
       document.getElementById('corridorWorkbench').classList.toggle('hidden', mode !== 'split');
+      document.getElementById('corridorMobBar').classList.toggle('hidden', mode !== 'split');
       document.getElementById('corridorTableWrap').classList.toggle('hidden', mode !== 'table');
     });
   });
